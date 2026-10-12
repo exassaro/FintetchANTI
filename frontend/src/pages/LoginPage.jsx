@@ -2,9 +2,10 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { loginUser } from '../api/auth';
 import { getFinancialNews } from '../api/analytics';
-import { LogIn, AlertTriangle, Loader2, Lock, Mail, BarChart2, ShieldCheck, Brain, Sun, Moon, Link } from 'lucide-react';
+import { LogIn, AlertTriangle, Loader2, Lock, Mail, BarChart2, ShieldCheck, Brain, Sun, Moon } from 'lucide-react';
 import { IconButton, Tooltip, Fade } from '@mui/material';
 import logoUrl from '../assets/logo.svg';
+import ContactAdminPopover from '../components/ContactAdminPopover';
 
 export default function LoginPage() {
     const { login } = useAuth();
@@ -139,15 +140,12 @@ export default function LoginPage() {
                 )
             })}
 
-            <div style={{ display: 'flex', gap: 0, alignItems: 'stretch', position: 'relative', zIndex: 1, maxWidth: 880, width: '100%', margin: '0 24px' }}>
+            <div className="login-panels" style={{ display: 'flex', gap: 0, alignItems: 'stretch', position: 'relative', zIndex: 1, maxWidth: 880, width: '100%', margin: '0 24px' }}>
 
                 {/* ── Left panel: Branding & features ── */}
-                <div className="glass-card" style={{
+                <div className="glass-card login-panel login-panel-left" style={{
                     flex: '1 1 440px',
-                    padding: '48px 40px',
                     background: isDark ? 'linear-gradient(135deg, rgba(5,150,105,0.7) 0%, rgba(16,185,129,0.5) 100%)' : 'linear-gradient(135deg, rgba(5,150,105,0.85) 0%, rgba(16,185,129,0.7) 100%)',
-                    borderRadius: '16px 0 0 16px',
-                    borderRight: 'none',
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'center',
@@ -222,11 +220,8 @@ export default function LoginPage() {
                 </div>
 
                 {/* ── Right panel: Login form ── */}
-                <div className="glass-card" style={{
+                <div className="glass-card login-panel login-panel-right" style={{
                     flex: '1 1 440px',
-                    padding: '48px 40px',
-                    borderRadius: '0 16px 16px 0',
-                    borderLeft: 'none',
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'center',
@@ -358,7 +353,7 @@ export default function LoginPage() {
                         fontSize: '0.72rem', color: 'var(--text-muted)',
                         lineHeight: 1.5,
                     }}>
-                        Internal use only · Contact your administrator for access
+                        Internal use only · <ContactAdminPopover /> for access
                     </div>
                 </div>
             </div>

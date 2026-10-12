@@ -1654,3 +1654,58 @@ hr {
   transition: background-color 5000s ease-in-out 0s;
   -webkit-text-fill-color: var(--text-primary) !important;
 }
+/* ─── Login panels (stack on narrow screens) ──────────────────────────── */
+.login-panel {
+  padding: 48px 40px;
+}
+
+.login-panel-left {
+  border-radius: 16px 0 0 16px;
+  border-right: none !important;
+}
+
+.login-panel-right {
+  border-radius: 0 16px 16px 0;
+  border-left: none !important;
+}
+
+@media (max-width: 768px) {
+  .login-panels {
+    flex-wrap: wrap;
+    margin: 24px 16px !important;
+  }
+
+  .login-panel {
+    padding: 32px 24px;
+  }
+
+  .login-panel-left {
+    border-radius: 16px 16px 0 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-bottom: none !important;
+  }
+
+  .login-panel-right {
+    border-radius: 0 0 16px 16px;
+    border-left: 1px solid rgba(255, 255, 255, 0.3) !important;
+  }
+}
+
+/* Inline text button that looks like a link (keyboard accessible) */
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--accent-green);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.link-button:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--accent-green);
+  outline-offset: 2px;
+}
