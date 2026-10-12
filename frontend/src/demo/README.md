@@ -67,5 +67,5 @@ Until fixtures exist, the build still passes and `/demo` shows a
 
 The login page popover and the demo's "Request access" links use
 `VITE_ADMIN_CONTACT_EMAIL`. If it isn't set, they fall back to
-`shahinpo2001@gmail.com`. To change the address, set the variable in Vercel →
+`shahinproffesional@gmail.com`. To change the address, set the variable in Vercel →
 Project → Settings → Environment Variables and redeploy.
