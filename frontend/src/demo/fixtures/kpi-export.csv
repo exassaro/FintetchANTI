@@ -1,0 +1,301 @@
+transaction_id,transaction_date,amount,currency,description,vendor_name,category_label,gst_slab,net_amount,itc_eligible_amount,gst_liablity_amount
+TXN-2510-0001,2025-10-03,17190.61,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,14568.313559322036,2622.2964406779647,2622.2964406779647
+TXN-2510-0002,2025-10-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2510-0003,2025-10-06,2709.33,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,2296.042372881356,413.28762711864374,413.28762711864374
+TXN-2510-0004,2025-10-06,2025.39,INR,courier charges for documents,speedline couriers,logistics,5,1928.942857142857,96.44714285714304,96.44714285714304
+TXN-2510-0005,2025-10-08,4329.95,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3669.4491525423728,660.5008474576271,660.5008474576271
+TXN-2510-0006,2025-10-08,59760.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,50644.06779661017,9115.932203389828,9115.932203389828
+TXN-2510-0007,2025-10-08,73120.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,61966.101694915254,11153.898305084746,11153.898305084746
+TXN-2510-0008,2025-10-08,48720.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,41288.135593220344,7431.864406779656,7431.864406779656
+TXN-2510-0009,2025-10-09,5112.24,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,4332.406779661017,779.8332203389828,779.8332203389828
+TXN-2510-0010,2025-10-11,6181.03,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,5238.161016949152,942.8689830508474,942.8689830508474
+TXN-2510-0011,2025-10-11,15721.05,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,13322.92372881356,2398.12627118644,2398.12627118644
+TXN-2510-0012,2025-10-14,8235.06,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,6978.864406779661,1256.1955932203382,1256.1955932203382
+TXN-2510-0013,2025-10-17,7982.29,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,5,7602.1809523809525,380.1090476190475,380.1090476190475
+TXN-2510-0014,2025-10-18,7253.24,INR,aerated soft drinks cases for event,fizz beverage distributors,beverages,18,6146.813559322034,1106.4264406779657,1106.4264406779657
+TXN-2510-0015,2025-10-20,5592.59,INR,cigarette cartons for guest lounge,ganga tobacco wholesale,hospitality,18,4739.483050847458,853.1069491525423,853.1069491525423
+TXN-2510-0016,2025-10-20,30580.0,INR,employee skill training course fee,saraswati vocational institute,education,18,25915.254237288136,4664.745762711864,4664.745762711864
+TXN-2510-0017,2025-10-21,14827.33,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,12565.533898305086,2261.796101694914,2261.796101694914
+TXN-2510-0018,2025-10-21,8934.48,INR,printer toner cartridges,pragati office stationers,office supplies,5,8509.028571428571,425.45142857142855,425.45142857142855
+TXN-2510-0019,2025-10-22,21960.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,18610.169491525423,3349.830508474577,3349.830508474577
+TXN-2510-0020,2025-10-24,12739.98,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,10796.593220338984,1943.3867796610157,1943.3867796610157
+TXN-2510-0021,2025-10-25,1684.67,INR,courier charges for documents,speedline couriers,logistics,5,1604.4476190476191,80.22238095238095,80.22238095238095
+TXN-2510-0022,2025-10-25,2729.61,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2313.228813559322,416.381186440678,416.381186440678
+TXN-2510-0023,2025-10-27,31530.0,INR,security guard services monthly,raksha facility services,professional services,5,30028.571428571428,1501.4285714285725,1501.4285714285725
+TXN-2510-0024,2025-10-28,61410.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,40,43864.28571428572,17545.714285714283,17545.714285714283
+TXN-2510-0025,2025-10-29,5936.29,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,5030.754237288136,905.5357627118638,905.5357627118638
+TXN-2510-0026,2025-10-29,57030.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,48330.50847457627,8699.491525423728,8699.491525423728
+TXN-2511-0027,2025-11-01,6010.55,INR,edible oil tins for canteen,nilgiri provisions mart,food groceries,18,5093.686440677967,916.8635593220333,916.8635593220333
+TXN-2511-0028,2025-11-01,699.77,INR,courier charges for documents,speedline couriers,logistics,5,666.447619047619,33.32238095238097,33.32238095238097
+TXN-2511-0029,2025-11-03,2593.43,INR,printer toner cartridges,pragati office stationers,office supplies,5,2469.933333333333,123.4966666666669,123.4966666666669
+TXN-2511-0030,2025-11-03,3142.27,INR,cab hire for client visit,sahyadri cab services,travel,5,2992.638095238095,149.63190476190493,149.63190476190493
+TXN-2511-0031,2025-11-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2511-0032,2025-11-06,16636.56,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,14098.779661016952,2537.7803389830497,2537.7803389830497
+TXN-2511-0033,2025-11-07,9325.76,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,7903.186440677967,1422.5735593220334,1422.5735593220334
+TXN-2511-0034,2025-11-10,4752.79,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,4027.7881355932204,725.0018644067795,725.0018644067795
+TXN-2511-0035,2025-11-10,48640.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,46323.80952380952,2316.1904761904807,2316.1904761904807
+TXN-2511-0036,2025-11-12,2771.44,INR,caffeinated energy drinks for sales offsite,fizz beverage distributors,beverages,18,2348.677966101695,422.76203389830516,422.76203389830516
+TXN-2511-0037,2025-11-14,4066.52,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3446.2033898305085,620.3166101694915,620.3166101694915
+TXN-2511-0038,2025-11-15,21930.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,18,18584.745762711864,3345.254237288136,3345.254237288136
+TXN-2511-0039,2025-11-15,4667.8,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,18,3955.7627118644073,712.0372881355929,712.0372881355929
+TXN-2511-0040,2025-11-17,1598.36,INR,a4 paper reams and stationery,pragati office stationers,office supplies,5,1522.2476190476189,76.11238095238105,76.11238095238105
+TXN-2511-0041,2025-11-18,1740.91,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,0,1740.91,0.0,0.0
+TXN-2511-0042,2025-11-18,16815.73,INR,rail freight charges for goods dispatch,bharat cargo movers,logistics,18,14250.618644067798,2565.111355932202,2565.111355932202
+TXN-2511-0043,2025-11-19,36930.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,35171.42857142857,1758.5714285714275,1758.5714285714275
+TXN-2511-0044,2025-11-20,22080.0,INR,employee skill training course fee,saraswati vocational institute,education,18,18711.864406779663,3368.135593220337,3368.135593220337
+TXN-2511-0045,2025-11-20,11455.19,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,10909.704761904763,545.485238095238,545.485238095238
+TXN-2511-0046,2025-11-21,39440.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,33423.728813559326,6016.271186440674,6016.271186440674
+TXN-2511-0047,2025-11-24,17069.4,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,14465.593220338986,2603.8067796610158,2603.8067796610158
+TXN-2511-0048,2025-11-25,11864.39,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,5,11299.419047619047,564.9709523809524,564.9709523809524
+TXN-2511-0049,2025-11-26,48000.0,INR,cloud server hosting monthly charges,gokul dairy cooperative store,software,18,40677.96610169492,7322.033898305082,7322.033898305082
+TXN-2511-0050,2025-11-27,10944.83,INR,rail freight charges for goods dispatch,bharat cargo movers,logistics,18,9275.27966101695,1669.55033898305,1669.55033898305
+TXN-2511-0051,2025-11-28,13702.81,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,11612.550847457627,2090.2591525423722,2090.2591525423722
+TXN-2511-0052,2025-11-28,29480.0,INR,security guard services monthly,raksha facility services,professional services,18,24983.050847457627,4496.949152542373,4496.949152542373
+TXN-2511-0053,2025-11-28,5788.94,INR,edible oil tins for canteen,nilgiri provisions mart,food groceries,18,4905.881355932203,883.0586440677962,883.0586440677962
+TXN-2511-0054,2025-11-28,32310.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,27381.35593220339,4928.644067796609,4928.644067796609
+TXN-2511-0055,2025-11-29,5496.67,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,4658.1949152542375,838.4750847457626,838.4750847457626
+TXN-2512-0056,2025-12-01,37490.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,31771.186440677968,5718.813559322032,5718.813559322032
+TXN-2512-0057,2025-12-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2512-0058,2025-12-05,31480.0,INR,security guard services monthly,raksha facility services,professional services,5,29980.952380952378,1499.047619047622,1499.047619047622
+TXN-2512-0059,2025-12-05,5688.93,INR,caffeinated energy drinks for sales offsite,fizz beverage distributors,beverages,18,4821.127118644068,867.8028813559322,867.8028813559322
+TXN-2512-0060,2025-12-05,4304.3,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,3647.71186440678,656.5881355932202,656.5881355932202
+TXN-2512-0061,2025-12-09,20440.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,19466.666666666664,973.3333333333358,973.3333333333358
+TXN-2512-0062,2025-12-09,168000.0,INR,cab hire for client visit,sahyadri cab services,travel,18,142372.88135593222,25627.118644067785,25627.118644067785
+TXN-2512-0063,2025-12-11,4180.26,INR,printer toner cartridges,pragati office stationers,office supplies,18,3542.5932203389834,637.6667796610168,637.6667796610168
+TXN-2512-0064,2025-12-11,1586.75,INR,courier charges for documents,speedline couriers,logistics,5,1511.1904761904761,75.55952380952385,75.55952380952385
+TXN-2512-0065,2025-12-15,1671.61,INR,a4 paper reams and stationery,pragati office stationers,office supplies,5,1592.0095238095237,79.60047619047623,79.60047619047623
+TXN-2512-0066,2025-12-16,19485.54,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,16513.169491525427,2972.3705084745743,2972.3705084745743
+TXN-2512-0067,2025-12-16,5573.03,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,4722.906779661017,850.1232203389827,850.1232203389827
+TXN-2512-0068,2025-12-19,5426.09,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,4598.381355932203,827.7086440677967,827.7086440677967
+TXN-2512-0069,2025-12-20,2267.11,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,1921.2796610169494,345.83033898305075,345.83033898305075
+TXN-2512-0070,2025-12-22,4124.32,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3495.186440677966,629.1335593220338,629.1335593220338
+TXN-2512-0071,2025-12-22,2710.34,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,2296.898305084746,413.4416949152542,413.4416949152542
+TXN-2512-0072,2025-12-22,6653.28,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,5638.372881355932,1014.9071186440679,1014.9071186440679
+TXN-2512-0073,2025-12-24,31900.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,30380.952380952378,1519.047619047622,1519.047619047622
+TXN-2512-0074,2025-12-25,22800.0,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,19322.033898305086,3477.966101694914,3477.966101694914
+TXN-2512-0075,2025-12-25,27920.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,23661.016949152545,4258.983050847455,4258.983050847455
+TXN-2512-0076,2025-12-30,3783.27,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,18,3206.161016949153,577.1089830508472,577.1089830508472
+TXN-2512-0077,2025-12-30,1295.51,INR,courier charges for documents,speedline couriers,logistics,5,1233.8190476190475,61.69095238095247,61.69095238095247
+TXN-2601-0078,2026-01-02,3335.08,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,2826.3389830508477,508.74101694915225,508.74101694915225
+TXN-2601-0079,2026-01-03,6161.99,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,18,5222.025423728814,939.9645762711862,939.9645762711862
+TXN-2601-0080,2026-01-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2601-0081,2026-01-05,7034.99,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,5,6699.990476190475,334.99952380952436,334.99952380952436
+TXN-2601-0082,2026-01-05,55330.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,46889.83050847458,8440.16949152542,8440.16949152542
+TXN-2601-0083,2026-01-06,6637.96,INR,edible oil tins for canteen,nilgiri provisions mart,food groceries,18,5625.389830508475,1012.5701694915251,1012.5701694915251
+TXN-2601-0084,2026-01-06,3092.77,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,2620.991525423729,471.77847457627104,471.77847457627104
+TXN-2601-0085,2026-01-08,3685.86,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,3123.6101694915255,562.2498305084746,562.2498305084746
+TXN-2601-0086,2026-01-09,30140.0,INR,security guard services monthly,raksha facility services,professional services,5,28704.761904761905,1435.2380952380954,1435.2380952380954
+TXN-2601-0087,2026-01-14,3442.14,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,2917.0677966101694,525.0722033898305,525.0722033898305
+TXN-2601-0088,2026-01-14,23820.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,20186.440677966104,3633.559322033896,3633.559322033896
+TXN-2601-0089,2026-01-16,59920.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,50779.661016949154,9140.338983050846,9140.338983050846
+TXN-2601-0090,2026-01-16,2341.64,INR,courier charges for documents,speedline couriers,logistics,5,2230.133333333333,111.50666666666666,111.50666666666666
+TXN-2601-0091,2026-01-17,485000.0,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,411016.9491525424,73983.0508474576,73983.0508474576
+TXN-2601-0092,2026-01-22,2865.96,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,2428.7796610169494,437.18033898305066,437.18033898305066
+TXN-2601-0093,2026-01-22,15000.63,INR,employee skill training course fee,saraswati vocational institute,education,18,12712.398305084746,2288.2316949152537,2288.2316949152537
+TXN-2601-0094,2026-01-23,10769.32,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,10256.495238095238,512.8247619047615,512.8247619047615
+TXN-2601-0095,2026-01-23,12772.49,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,10824.144067796611,1948.3459322033887,1948.3459322033887
+TXN-2601-0096,2026-01-24,20980.0,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,17779.661016949154,3200.338983050846,3200.338983050846
+TXN-2601-0097,2026-01-26,55400.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,46949.15254237288,8450.847457627118,8450.847457627118
+TXN-2601-0098,2026-01-27,1862.59,INR,cab hire for client visit,sahyadri cab services,travel,5,1773.895238095238,88.69476190476189,88.69476190476189
+TXN-2601-0099,2026-01-27,27640.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,23423.728813559323,4216.271186440677,4216.271186440677
+TXN-2601-0100,2026-01-27,60860.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,51576.27118644068,9283.728813559319,9283.728813559319
+TXN-2601-0101,2026-01-27,27640.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,23423.728813559323,4216.271186440677,4216.271186440677
+TXN-2601-0102,2026-01-29,29190.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,18,24737.288135593222,4452.711864406778,4452.711864406778
+TXN-2601-0103,2026-01-29,13787.79,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,11684.56779661017,2103.2222033898306,2103.2222033898306
+TXN-2601-0104,2026-01-30,4666.78,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,3954.898305084746,711.8816949152538,711.8816949152538
+TXN-2601-0105,2026-01-30,52010.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,44076.27118644068,7933.728813559319,7933.728813559319
+TXN-2602-0106,2026-02-03,2076.88,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,1760.0677966101696,316.81220338983053,316.81220338983053
+TXN-2602-0107,2026-02-03,70980.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,60152.54237288136,10827.457627118638,10827.457627118638
+TXN-2602-0108,2026-02-03,3655.64,INR,cigarette cartons for guest lounge,ganga tobacco wholesale,hospitality,18,3098.0,557.6399999999999,557.6399999999999
+TXN-2602-0109,2026-02-04,5556.59,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,4708.974576271186,847.6154237288138,847.6154237288138
+TXN-2602-0110,2026-02-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2602-0111,2026-02-09,31230.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,26466.101694915254,4763.8983050847455,4763.8983050847455
+TXN-2602-0112,2026-02-09,31760.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,26915.254237288136,4844.745762711864,4844.745762711864
+TXN-2602-0113,2026-02-09,3319.18,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2812.864406779661,506.315593220339,506.315593220339
+TXN-2602-0114,2026-02-09,31760.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,26915.254237288136,4844.745762711864,4844.745762711864
+TXN-2602-0115,2026-02-10,5100.99,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,18,4322.872881355932,778.1171186440679,778.1171186440679
+TXN-2602-0116,2026-02-13,1595.04,INR,courier charges for documents,speedline couriers,logistics,5,1519.0857142857142,75.95428571428579,75.95428571428579
+TXN-2602-0117,2026-02-13,3685.02,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,3122.898305084746,562.121694915254,562.121694915254
+TXN-2602-0118,2026-02-14,2850000.0,INR,premium suv purchase for director,royal wheels motors,vehicles,40,2035714.285714286,814285.7142857141,814285.7142857141
+TXN-2602-0119,2026-02-16,4199.56,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,3558.949152542373,640.6108474576272,640.6108474576272
+TXN-2602-0120,2026-02-17,21940.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,18593.22033898305,3346.77966101695,3346.77966101695
+TXN-2602-0121,2026-02-18,34980.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,29644.067796610172,5335.932203389828,5335.932203389828
+TXN-2602-0122,2026-02-18,37500.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,35714.28571428571,1785.7142857142899,1785.7142857142899
+TXN-2602-0123,2026-02-19,8474.17,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,7181.5,1292.67,1292.67
+TXN-2602-0124,2026-02-20,15401.02,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,13051.711864406781,2349.308135593219,2349.308135593219
+TXN-2602-0125,2026-02-20,6437.78,INR,printer toner cartridges,pragati office stationers,office supplies,18,5455.745762711865,982.034237288135,982.034237288135
+TXN-2602-0126,2026-02-24,2001.1,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,1695.8474576271187,305.2525423728812,305.2525423728812
+TXN-2602-0127,2026-02-24,8376.64,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,7977.75238095238,398.8876190476194,398.8876190476194
+TXN-2602-0128,2026-02-24,8500.43,INR,printer toner cartridges,pragati office stationers,office supplies,5,8095.647619047619,404.7823809523816,404.7823809523816
+TXN-2602-0129,2026-02-25,29920.0,INR,security guard services monthly,raksha facility services,professional services,5,28495.238095238095,1424.7619047619046,1424.7619047619046
+TXN-2602-0130,2026-02-27,4606.7,INR,cigarette cartons for guest lounge,ganga tobacco wholesale,hospitality,18,3903.983050847458,702.7169491525419,702.7169491525419
+TXN-2602-0131,2026-02-28,200000.0,INR,miscellaneous cash payment,cash,miscellaneous,18,169491.52542372883,30508.47457627117,30508.47457627117
+TXN-2603-0132,2026-03-03,2598.76,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,2202.3389830508477,396.42101694915254,396.42101694915254
+TXN-2603-0133,2026-03-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2603-0134,2026-03-06,31630.0,INR,security guard services monthly,raksha facility services,professional services,5,30123.809523809523,1506.190476190477,1506.190476190477
+TXN-2603-0135,2026-03-07,89250.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,75635.59322033898,13614.406779661018,13614.406779661018
+TXN-2603-0136,2026-03-09,2917.35,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2472.330508474576,445.01949152542375,445.01949152542375
+TXN-2603-0137,2026-03-10,10962.53,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,9290.27966101695,1672.2503389830508,1672.2503389830508
+TXN-2603-0138,2026-03-10,23910.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,20262.71186440678,3647.2881355932186,3647.2881355932186
+TXN-2603-0139,2026-03-11,54190.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,51609.52380952381,2580.476190476191,2580.476190476191
+TXN-2603-0140,2026-03-11,38670.0,INR,employee skill training course fee,saraswati vocational institute,education,18,32771.18644067797,5898.813559322029,5898.813559322029
+TXN-2603-0141,2026-03-11,1950000.0,INR,premium suv purchase for director,hariyali farm fresh supplies,food groceries,40,1392857.142857143,557142.857142857,557142.857142857
+TXN-2603-0142,2026-03-11,54190.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,51609.52380952381,2580.476190476191,2580.476190476191
+TXN-2603-0143,2026-03-14,2871.88,INR,cab hire for client visit,sahyadri cab services,travel,5,2735.1238095238095,136.75619047619057,136.75619047619057
+TXN-2603-0144,2026-03-17,17623.68,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,16784.457142857143,839.2228571428568,839.2228571428568
+TXN-2603-0145,2026-03-23,1875.01,INR,cab hire for client visit,sahyadri cab services,travel,5,1785.7238095238095,89.28619047619054,89.28619047619054
+TXN-2603-0146,2026-03-25,24670.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,20906.77966101695,3763.22033898305,3763.22033898305
+TXN-2603-0147,2026-03-28,5396.55,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,4573.347457627119,823.202542372881,823.202542372881
+TXN-2603-0148,2026-03-28,1327.87,INR,courier charges for documents,speedline couriers,logistics,5,1264.638095238095,63.23190476190484,63.23190476190484
+TXN-2603-0149,2026-03-30,4179.87,INR,cab hire for client visit,sahyadri cab services,travel,5,3980.828571428571,199.0414285714287,199.0414285714287
+TXN-2603-0150,2026-03-31,3956.76,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,3353.1864406779664,603.5735593220338,603.5735593220338
+TXN-2604-0151,2026-04-02,5536.76,INR,printer toner cartridges,pragati office stationers,office supplies,18,4692.169491525424,844.5905084745764,844.5905084745764
+TXN-2604-0152,2026-04-03,876.55,INR,courier charges for documents,speedline couriers,logistics,5,834.8095238095237,41.740476190476215,41.740476190476215
+TXN-2604-0153,2026-04-03,73010.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,61872.88135593221,11137.118644067792,11137.118644067792
+TXN-2604-0154,2026-04-03,17510.93,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,14839.77118644068,2671.158813559321,2671.158813559321
+TXN-2604-0155,2026-04-04,29190.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,24737.288135593222,4452.711864406778,4452.711864406778
+TXN-2604-0156,2026-04-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2604-0157,2026-04-06,1991.7,INR,cab hire for client visit,sahyadri cab services,travel,5,1896.857142857143,94.84285714285716,94.84285714285716
+TXN-2604-0158,2026-04-08,36500.0,INR,accounting software annual subscription,ledgerwise software solutions,software,18,30932.20338983051,5567.796610169491,5567.796610169491
+TXN-2604-0159,2026-04-09,50300.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,42627.1186440678,7672.881355932201,7672.881355932201
+TXN-2604-0160,2026-04-09,50300.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,42627.1186440678,7672.881355932201,7672.881355932201
+TXN-2604-0161,2026-04-10,544.61,INR,courier charges for documents,speedline couriers,logistics,5,518.6761904761904,25.9338095238096,25.9338095238096
+TXN-2604-0162,2026-04-11,10619.31,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,10113.628571428571,505.6814285714281,505.6814285714281
+TXN-2604-0163,2026-04-13,73470.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,62262.71186440678,11207.288135593219,11207.288135593219
+TXN-2604-0164,2026-04-13,26120.0,INR,employee skill training course fee,saraswati vocational institute,education,18,22135.593220338986,3984.4067796610143,3984.4067796610143
+TXN-2604-0165,2026-04-14,27790.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,23550.84745762712,4239.152542372882,4239.152542372882
+TXN-2604-0166,2026-04-15,2705.63,INR,printer toner cartridges,pragati office stationers,office supplies,18,2292.906779661017,412.7232203389831,412.7232203389831
+TXN-2604-0167,2026-04-17,23000.0,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,19491.525423728814,3508.4745762711864,3508.4745762711864
+TXN-2604-0168,2026-04-17,15672.16,INR,rail freight charges for goods dispatch,bharat cargo movers,logistics,18,13281.49152542373,2390.6684745762705,2390.6684745762705
+TXN-2604-0169,2026-04-18,3306.38,INR,cab hire for client visit,sahyadri cab services,travel,5,3148.9333333333334,157.44666666666672,157.44666666666672
+TXN-2604-0170,2026-04-18,58830.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,49855.932203389835,8974.067796610165,8974.067796610165
+TXN-2604-0171,2026-04-21,15596.68,INR,rail freight charges for goods dispatch,bharat cargo movers,logistics,18,13217.525423728814,2379.1545762711867,2379.1545762711867
+TXN-2604-0172,2026-04-22,1398.56,INR,cab hire for client visit,sahyadri cab services,travel,5,1331.9619047619046,66.59809523809531,66.59809523809531
+TXN-2604-0173,2026-04-22,25020.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,21203.389830508477,3816.6101694915233,3816.6101694915233
+TXN-2604-0174,2026-04-23,7056.13,INR,a4 paper reams and stationery,pragati office stationers,office supplies,5,6720.1238095238095,336.00619047619057,336.00619047619057
+TXN-2604-0175,2026-04-27,6950.82,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,5890.525423728814,1060.294576271186,1060.294576271186
+TXN-2604-0176,2026-04-27,3707.55,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3141.991525423729,565.5584745762712,565.5584745762712
+TXN-2604-0177,2026-04-27,32880.0,INR,security guard services monthly,raksha facility services,professional services,5,31314.285714285714,1565.7142857142862,1565.7142857142862
+TXN-2604-0178,2026-04-27,1368.06,INR,courier charges for documents,speedline couriers,logistics,5,1302.9142857142856,65.14571428571435,65.14571428571435
+TXN-2604-0179,2026-04-28,12054.12,INR,rail freight charges for goods dispatch,bharat cargo movers,logistics,18,10215.35593220339,1838.76406779661,1838.76406779661
+TXN-2604-0180,2026-04-28,16397.33,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,13896.042372881358,2501.2876271186433,2501.2876271186433
+TXN-2604-0181,2026-04-28,7868.73,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,5,7494.028571428571,374.70142857142855,374.70142857142855
+TXN-2604-0182,2026-04-29,10498.67,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,8897.177966101695,1601.4920338983047,1601.4920338983047
+TXN-2604-0183,2026-04-29,64280.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,40,45914.28571428572,18365.714285714283,18365.714285714283
+TXN-2604-0184,2026-04-29,4126.86,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,3497.338983050847,629.5210169491525,629.5210169491525
+TXN-2604-0185,2026-04-30,8274.66,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,7012.423728813559,1262.2362711864407,1262.2362711864407
+TXN-2605-0186,2026-05-01,28930.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,24516.949152542373,4413.050847457627,4413.050847457627
+TXN-2605-0187,2026-05-02,24070.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,20398.305084745763,3671.6949152542365,3671.6949152542365
+TXN-2605-0188,2026-05-02,47370.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,45114.28571428571,2255.71428571429,2255.71428571429
+TXN-2605-0189,2026-05-04,9492.68,INR,printer toner cartridges,pragati office stationers,office supplies,5,9040.647619047619,452.0323809523816,452.0323809523816
+TXN-2605-0190,2026-05-04,1008.08,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,960.0761904761905,48.00380952380954,48.00380952380954
+TXN-2605-0191,2026-05-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2605-0192,2026-05-07,6799.13,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,6475.361904761905,323.76809523809516,323.76809523809516
+TXN-2605-0193,2026-05-08,42310.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,40295.23809523809,2014.7619047619082,2014.7619047619082
+TXN-2605-0194,2026-05-09,11149.63,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,9448.838983050848,1700.7910169491515,1700.7910169491515
+TXN-2605-0195,2026-05-12,2335.62,INR,a4 paper reams and stationery,pragati office stationers,office supplies,5,2224.3999999999996,111.22000000000025,111.22000000000025
+TXN-2605-0196,2026-05-14,2505.79,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,2123.5508474576272,382.2391525423727,382.2391525423727
+TXN-2605-0197,2026-05-15,21550.0,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,18262.71186440678,3287.2881355932186,3287.2881355932186
+TXN-2605-0198,2026-05-16,3924.79,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,3326.093220338983,598.696779661017,598.696779661017
+TXN-2605-0199,2026-05-18,2579.71,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2186.1949152542375,393.5150847457626,393.5150847457626
+TXN-2605-0200,2026-05-19,4415.27,INR,aerated soft drinks cases for event,fizz beverage distributors,beverages,18,3741.754237288136,673.5157627118642,673.5157627118642
+TXN-2605-0201,2026-05-19,12510.75,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,10602.330508474577,1908.419491525423,1908.419491525423
+TXN-2605-0202,2026-05-21,25900.0,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,21949.15254237288,3950.8474576271183,3950.8474576271183
+TXN-2605-0203,2026-05-21,33480.0,INR,security guard services monthly,raksha facility services,professional services,5,31885.714285714283,1594.2857142857174,1594.2857142857174
+TXN-2605-0204,2026-05-21,7049.1,INR,a4 paper reams and stationery,pragati office stationers,office supplies,5,6713.428571428572,335.6714285714288,335.6714285714288
+TXN-2605-0205,2026-05-22,94500.0,INR,courier charges for documents,speedline couriers,logistics,18,80084.74576271187,14415.254237288129,14415.254237288129
+TXN-2605-0206,2026-05-27,6811.52,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,5772.474576271187,1039.0454237288131,1039.0454237288131
+TXN-2605-0207,2026-05-30,4353.45,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,3689.364406779661,664.085593220339,664.085593220339
+TXN-2605-0208,2026-05-30,64070.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,54296.61016949153,9773.389830508473,9773.389830508473
+TXN-2606-0209,2026-06-01,8400.79,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,5,8000.752380952382,400.03761904761905,400.03761904761905
+TXN-2606-0210,2026-06-04,5073.72,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,4299.762711864407,773.9572881355934,773.9572881355934
+TXN-2606-0211,2026-06-04,42460.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,35983.05084745763,6476.949152542373,6476.949152542373
+TXN-2606-0212,2026-06-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2606-0213,2026-06-05,3283.98,INR,cab hire for client visit,sahyadri cab services,travel,5,3127.6,156.3800000000001,156.3800000000001
+TXN-2606-0214,2026-06-13,72600.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,61525.42372881356,11074.576271186437,11074.576271186437
+TXN-2606-0215,2026-06-13,10654.04,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,10146.704761904763,507.3352380952383,507.3352380952383
+TXN-2606-0216,2026-06-15,63100.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,53474.576271186445,9625.423728813555,9625.423728813555
+TXN-2606-0217,2026-06-17,1645.76,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,1567.3904761904762,78.3695238095238,78.3695238095238
+TXN-2606-0218,2026-06-19,9288.59,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,7871.686440677967,1416.9035593220333,1416.9035593220333
+TXN-2606-0219,2026-06-20,1929.05,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,1837.1904761904761,91.85952380952381,91.85952380952381
+TXN-2606-0220,2026-06-20,78000.0,INR,chartered accountant audit fees,mehta iyer and associates,professional services,18,66101.69491525424,11898.305084745763,11898.305084745763
+TXN-2606-0221,2026-06-22,31420.0,INR,security guard services monthly,raksha facility services,professional services,5,29923.809523809523,1496.190476190477,1496.190476190477
+TXN-2606-0222,2026-06-22,1971.6,INR,cab hire for client visit,sahyadri cab services,travel,5,1877.7142857142856,93.88571428571436,93.88571428571436
+TXN-2606-0223,2026-06-23,20760.0,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,17593.22033898305,3166.77966101695,3166.77966101695
+TXN-2606-0224,2026-06-23,4300.81,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3644.754237288136,656.0557627118642,656.0557627118642
+TXN-2606-0225,2026-06-25,21390.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,18127.1186440678,3262.8813559322007,3262.8813559322007
+TXN-2606-0226,2026-06-26,8293.81,INR,printer toner cartridges,pragati office stationers,office supplies,5,7898.866666666666,394.9433333333336,394.9433333333336
+TXN-2606-0227,2026-06-27,45070.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,38194.91525423729,6875.08474576271,6875.08474576271
+TXN-2606-0228,2026-06-27,42120.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,35694.91525423729,6425.08474576271,6425.08474576271
+TXN-2606-0229,2026-06-30,9574.07,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,9118.161904761904,455.9080952380955,455.9080952380955
+TXN-2606-0230,2026-06-30,500000.0,INR,advance adjustment entry,shanti realty holdings,rent,18,423728.81355932204,76271.18644067796,76271.18644067796
+TXN-2607-0231,2026-07-02,6528.35,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,5532.500000000001,995.8499999999995,995.8499999999995
+TXN-2607-0232,2026-07-02,2351.3,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,2239.3333333333335,111.9666666666667,111.9666666666667
+TXN-2607-0233,2026-07-04,1840.54,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,1559.7796610169491,280.7603389830508,280.7603389830508
+TXN-2607-0234,2026-07-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2607-0235,2026-07-06,3004.12,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2545.864406779661,458.25559322033905,458.25559322033905
+TXN-2607-0236,2026-07-07,18158.04,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,15388.169491525425,2769.870508474576,2769.870508474576
+TXN-2607-0237,2026-07-14,12163.7,INR,employee skill training course fee,saraswati vocational institute,education,18,10308.220338983052,1855.4796610169487,1855.4796610169487
+TXN-2607-0238,2026-07-15,33270.0,INR,security guard services monthly,raksha facility services,professional services,5,31685.714285714283,1584.2857142857174,1584.2857142857174
+TXN-2607-0239,2026-07-15,12988.43,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,11007.144067796611,1981.2859322033892,1981.2859322033892
+TXN-2607-0240,2026-07-15,96000.0,INR,chartered accountant audit fees,fizz beverage distributors,beverages,18,81355.93220338984,14644.067796610165,14644.067796610165
+TXN-2607-0241,2026-07-18,7200.46,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,6102.084745762712,1098.3752542372877,1098.3752542372877
+TXN-2607-0242,2026-07-22,2082.51,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,1764.8389830508477,317.67101694915254,317.67101694915254
+TXN-2607-0243,2026-07-23,87650.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,74279.66101694916,13370.338983050839,13370.338983050839
+TXN-2607-0244,2026-07-24,12884.65,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,10919.194915254238,1965.4550847457613,1965.4550847457613
+TXN-2607-0245,2026-07-24,67870.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,57516.94915254237,10353.050847457627,10353.050847457627
+TXN-2607-0246,2026-07-24,2617.37,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,18,2218.1101694915255,399.25983050847435,399.25983050847435
+TXN-2607-0247,2026-07-25,36340.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,30796.610169491527,5543.389830508473,5543.389830508473
+TXN-2607-0248,2026-07-25,2667.36,INR,cab hire for client visit,sahyadri cab services,travel,5,2540.342857142857,127.01714285714297,127.01714285714297
+TXN-2607-0249,2026-07-27,48490.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,41093.220338983054,7396.779661016946,7396.779661016946
+TXN-2607-0250,2026-07-29,21610.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,18313.5593220339,3296.4406779661003,3296.4406779661003
+TXN-2608-0251,2026-08-01,6539.45,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,5541.906779661017,997.5432203389828,997.5432203389828
+TXN-2608-0252,2026-08-01,1275.45,INR,courier charges for documents,speedline couriers,logistics,5,1214.7142857142858,60.735714285714266,60.735714285714266
+TXN-2608-0253,2026-08-03,212000.0,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,179661.01694915254,32338.983050847455,32338.983050847455
+TXN-2608-0254,2026-08-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2608-0255,2026-08-05,5737.42,INR,unbranded rice and wheat flour bulk,annapurna grain merchants,food groceries,18,4862.220338983051,875.199661016949,875.199661016949
+TXN-2608-0256,2026-08-06,2099.64,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,1779.3559322033898,320.2840677966101,320.2840677966101
+TXN-2608-0257,2026-08-06,46850.0,INR,annual health check up for staff,arogya diagnostic centre,healthcare,18,39703.38983050847,7146.610169491527,7146.610169491527
+TXN-2608-0258,2026-08-06,7034.31,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,6699.342857142858,334.9671428571428,334.9671428571428
+TXN-2608-0259,2026-08-07,85600.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,72542.37288135594,13057.627118644057,13057.627118644057
+TXN-2608-0260,2026-08-10,6539.4,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,5541.864406779661,997.5355932203383,997.5355932203383
+TXN-2608-0261,2026-08-11,4899.38,INR,printer toner cartridges,pragati office stationers,office supplies,18,4152.016949152543,747.3630508474571,747.3630508474571
+TXN-2608-0262,2026-08-14,3424.92,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,2902.474576271187,522.4454237288132,522.4454237288132
+TXN-2608-0263,2026-08-15,1662.78,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,1583.6,79.18000000000006,79.18000000000006
+TXN-2608-0264,2026-08-15,2360.93,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,2248.504761904762,112.425238095238,112.425238095238
+TXN-2608-0265,2026-08-18,2333.58,INR,courier charges for documents,speedline couriers,logistics,5,2222.4571428571426,111.12285714285736,111.12285714285736
+TXN-2608-0266,2026-08-18,6682.13,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,5662.822033898306,1019.3079661016945,1019.3079661016945
+TXN-2608-0267,2026-08-20,87600.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,74237.28813559322,13362.711864406781,13362.711864406781
+TXN-2608-0268,2026-08-22,2827.88,INR,fresh vegetables for staff canteen,hariyali farm fresh supplies,food groceries,18,2396.5084745762715,431.3715254237286,431.3715254237286
+TXN-2608-0269,2026-08-24,5970.93,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,5060.110169491526,910.8198305084743,910.8198305084743
+TXN-2608-0270,2026-08-26,2561.27,INR,packaged tea and biscuits for pantry,nilgiri provisions mart,food groceries,18,2170.56779661017,390.7022033898302,390.7022033898302
+TXN-2608-0271,2026-08-27,13159.61,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,11152.211864406781,2007.3981355932192,2007.3981355932192
+TXN-2608-0272,2026-08-28,2822.77,INR,cab hire for client visit,sahyadri cab services,travel,5,2688.352380952381,134.41761904761916,134.41761904761916
+TXN-2608-0273,2026-08-29,3496.54,INR,printer toner cartridges,pragati office stationers,office supplies,18,2963.169491525424,533.3705084745761,533.3705084745761
+TXN-2608-0274,2026-08-31,33600.0,INR,security guard services monthly,raksha facility services,professional services,5,32000.0,1600.0,1600.0
+TXN-2609-0275,2026-09-01,58150.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,55380.95238095238,2769.0476190476184,2769.0476190476184
+TXN-2609-0276,2026-09-02,1754.94,INR,fresh fruits for office pantry,hariyali farm fresh supplies,food groceries,5,1671.3714285714286,83.56857142857143,83.56857142857143
+TXN-2609-0277,2026-09-02,74000.0,INR,laptop purchase for new joiner,ganga tobacco wholesale,electronics,18,62711.86440677966,11288.135593220337,11288.135593220337
+TXN-2609-0278,2026-09-04,43820.0,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,41733.33333333333,2086.6666666666715,2086.6666666666715
+TXN-2609-0279,2026-09-04,20440.0,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,17322.033898305086,3117.966101694914,3117.966101694914
+TXN-2609-0280,2026-09-05,65000.0,INR,office premises monthly rent,shanti realty holdings,rent,18,55084.745762711864,9915.254237288136,9915.254237288136
+TXN-2609-0281,2026-09-05,10947.53,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,5,10426.219047619048,521.3109523809526,521.3109523809526
+TXN-2609-0282,2026-09-08,2199.59,INR,cab hire for client visit,sahyadri cab services,travel,5,2094.847619047619,104.74238095238115,104.74238095238115
+TXN-2609-0283,2026-09-10,31480.0,INR,security guard services monthly,raksha facility services,professional services,5,29980.952380952378,1499.047619047622,1499.047619047622
+TXN-2609-0284,2026-09-12,5949.66,INR,a4 paper reams and stationery,pragati office stationers,office supplies,18,5042.084745762712,907.5752542372875,907.5752542372875
+TXN-2609-0285,2026-09-12,9499.54,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,18,8050.457627118645,1449.0823728813557,1449.0823728813557
+TXN-2609-0286,2026-09-12,1295.54,INR,courier charges for documents,speedline couriers,logistics,5,1233.847619047619,61.69238095238097,61.69238095238097
+TXN-2609-0287,2026-09-16,12290.22,INR,cotton fabric for uniforms,kaveri textile traders,office supplies,18,10415.440677966102,1874.7793220338972,1874.7793220338972
+TXN-2609-0288,2026-09-16,35970.0,INR,economy class air tickets for sales team,yatra desk travel services,travel,18,30483.050847457627,5486.949152542373,5486.949152542373
+TXN-2609-0289,2026-09-17,4057.8,INR,milk and curd monthly supply,gokul dairy cooperative store,food groceries,18,3438.813559322034,618.9864406779661,618.9864406779661
+TXN-2609-0290,2026-09-21,7518.48,INR,mobile postpaid plans for staff,swiftnet broadband services,utilities,5,7160.457142857143,358.022857142857,358.022857142857
+TXN-2609-0291,2026-09-21,73770.0,INR,laptop purchase for new joiner,techno hub electronics,electronics,18,62516.94915254237,11253.050847457627,11253.050847457627
+TXN-2609-0292,2026-09-23,14584.12,INR,cloud server hosting monthly charges,nimbus cloud hosting,software,18,12359.423728813561,2224.69627118644,2224.69627118644
+TXN-2609-0293,2026-09-24,649.31,INR,courier charges for documents,speedline couriers,logistics,5,618.3904761904761,30.919523809523866,30.919523809523866
+TXN-2609-0294,2026-09-25,23220.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,19677.966101694918,3542.0338983050824,3542.0338983050824
+TXN-2609-0295,2026-09-25,3940.15,INR,cab hire for client visit,sahyadri cab services,travel,5,3752.5238095238096,187.62619047619046,187.62619047619046
+TXN-2609-0296,2026-09-25,23220.0,INR,office chairs and workstation furniture,woodcraft interiors,office supplies,18,19677.966101694918,3542.0338983050824,3542.0338983050824
+TXN-2609-0297,2026-09-26,16047.18,INR,legal consultation for vendor contract,desai legal advisors,professional services,5,15283.028571428571,764.1514285714293,764.1514285714293
+TXN-2609-0298,2026-09-28,4341.49,INR,broadband internet monthly bill,swiftnet broadband services,utilities,18,3679.228813559322,662.2611864406776,662.2611864406776
+TXN-2609-0299,2026-09-30,3832.64,INR,office air conditioner servicing,coolbreeze repair works,repairs maintenance,18,3248.0,584.6399999999999,584.6399999999999
+TXN-2609-0300,2026-09-30,72270.0,INR,digital marketing campaign charges,pixel kraft media agency,marketing,18,61245.76271186441,11024.237288135591,11024.237288135591

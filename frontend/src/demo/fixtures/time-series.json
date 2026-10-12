@@ -1,0 +1,522 @@
+{
+  "total_expenses": {
+    "history": [
+      {
+        "month": "2025-10-01",
+        "value": 578295.14
+      },
+      {
+        "month": "2025-11-01",
+        "value": 494954.12
+      },
+      {
+        "month": "2025-12-01",
+        "value": 473780.34
+      },
+      {
+        "month": "2026-01-01",
+        "value": 1090387.99
+      },
+      {
+        "month": "2026-02-01",
+        "value": 3488056.7399999998
+      },
+      {
+        "month": "2026-03-01",
+        "value": 2385220.2600000002
+      },
+      {
+        "month": "2026-04-01",
+        "value": 789752.2
+      },
+      {
+        "month": "2026-05-01",
+        "value": 522115.52
+      },
+      {
+        "month": "2026-06-01",
+        "value": 1046336.22
+      },
+      {
+        "month": "2026-07-01",
+        "value": 540716.83
+      },
+      {
+        "month": "2026-08-01",
+        "value": 612078.39
+      },
+      {
+        "month": "2026-09-01",
+        "value": 620248.19
+      }
+    ],
+    "forecast": [
+      {
+        "month": "2026-10-01",
+        "yhat": 3804414.6631762227,
+        "yhat_lower": 3804414.660785778,
+        "yhat_upper": 3804414.665972242,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-11-01",
+        "yhat": 1673141.3977238883,
+        "yhat_lower": 1673141.3896575593,
+        "yhat_upper": 1673141.4069339794,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-12-01",
+        "yhat": 3075483.1114395494,
+        "yhat_lower": 3075483.0956430663,
+        "yhat_upper": 3075483.1286523757,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-01-01",
+        "yhat": 3003969.254305451,
+        "yhat_lower": 3003969.2276903535,
+        "yhat_upper": 3003969.2816633964,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-02-01",
+        "yhat": 6649822.691546889,
+        "yhat_lower": 6649822.653627008,
+        "yhat_upper": 6649822.729886158,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-03-01",
+        "yhat": 4386894.568701506,
+        "yhat_lower": 4386894.517556558,
+        "yhat_upper": 4386894.618036472,
+        "model_used": "prophet"
+      }
+    ],
+    "meta": {
+      "model_used": "prophet",
+      "reason": "Sufficient history for Prophet.",
+      "warnings": [],
+      "n_points": 12,
+      "horizon_months": 6,
+      "value_col": "total_expenses"
+    }
+  },
+  "net_amount": {
+    "history": [
+      {
+        "month": "2025-10-01",
+        "value": 487375.0079903148
+      },
+      {
+        "month": "2025-11-01",
+        "value": 431986.1995883777
+      },
+      {
+        "month": "2025-12-01",
+        "value": 410781.2430185634
+      },
+      {
+        "month": "2026-01-01",
+        "value": 929529.2168684424
+      },
+      {
+        "month": "2026-02-01",
+        "value": 2585452.4223567396
+      },
+      {
+        "month": "2026-03-01",
+        "value": 1779303.2714285715
+      },
+      {
+        "month": "2026-04-01",
+        "value": 667846.5810330912
+      },
+      {
+        "month": "2026-05-01",
+        "value": 458192.9744148507
+      },
+      {
+        "month": "2026-06-01",
+        "value": 894822.8684422922
+      },
+      {
+        "month": "2026-07-01",
+        "value": 462251.97522195324
+      },
+      {
+        "month": "2026-08-01",
+        "value": 524071.0138014528
+      },
+      {
+        "month": "2026-09-01",
+        "value": 544289.711945117
+      }
+    ],
+    "forecast": [
+      {
+        "month": "2026-10-01",
+        "yhat": -3080802.6287152683,
+        "yhat_lower": -3091606.479412834,
+        "yhat_upper": -3067780.813232941,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-11-01",
+        "yhat": -3813019.7777569424,
+        "yhat_lower": -3848386.692909736,
+        "yhat_upper": -3774237.5841345177,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-12-01",
+        "yhat": -341465.0588409379,
+        "yhat_lower": -414979.5745290658,
+        "yhat_upper": -264821.2633196431,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-01-01",
+        "yhat": -4756252.374944208,
+        "yhat_lower": -4877630.969685531,
+        "yhat_upper": -4631171.751623491,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-02-01",
+        "yhat": -489186.6658407599,
+        "yhat_lower": -655560.0957946046,
+        "yhat_upper": -313493.94681506994,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-03-01",
+        "yhat": -3154999.0063578556,
+        "yhat_lower": -3374690.09704823,
+        "yhat_upper": -2922806.2864406444,
+        "model_used": "prophet"
+      }
+    ],
+    "meta": {
+      "model_used": "prophet",
+      "reason": "Sufficient history for Prophet.",
+      "warnings": [],
+      "n_points": 12,
+      "horizon_months": 6,
+      "value_col": "net_amount"
+    }
+  },
+  "gst_liability": {
+    "history": [
+      {
+        "month": "2025-10-01",
+        "value": 90920.13200968521
+      },
+      {
+        "month": "2025-11-01",
+        "value": 62967.92041162226
+      },
+      {
+        "month": "2025-12-01",
+        "value": 62999.09698143663
+      },
+      {
+        "month": "2026-01-01",
+        "value": 160858.77313155765
+      },
+      {
+        "month": "2026-02-01",
+        "value": 902604.3176432605
+      },
+      {
+        "month": "2026-03-01",
+        "value": 605916.9885714285
+      },
+      {
+        "month": "2026-04-01",
+        "value": 121905.61896690876
+      },
+      {
+        "month": "2026-05-01",
+        "value": 63922.54558514931
+      },
+      {
+        "month": "2026-06-01",
+        "value": 151513.35155770782
+      },
+      {
+        "month": "2026-07-01",
+        "value": 78464.85477804679
+      },
+      {
+        "month": "2026-08-01",
+        "value": 88007.37619854721
+      },
+      {
+        "month": "2026-09-01",
+        "value": 75958.47805488297
+      }
+    ],
+    "forecast": [
+      {
+        "month": "2026-10-01",
+        "yhat": -9223217.04535985,
+        "yhat_lower": -9223341.630753832,
+        "yhat_upper": -9223085.71236811,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-11-01",
+        "yhat": -8106194.085667018,
+        "yhat_lower": -8106625.00993841,
+        "yhat_upper": -8105755.0820459165,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-12-01",
+        "yhat": -9218090.733785376,
+        "yhat_lower": -9218931.75227042,
+        "yhat_upper": -9217250.204593617,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-01-01",
+        "yhat": -7616924.6444127755,
+        "yhat_lower": -7618283.458061376,
+        "yhat_upper": -7615568.477020196,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-02-01",
+        "yhat": -8651392.613040667,
+        "yhat_lower": -8653299.266503066,
+        "yhat_upper": -8649520.162860077,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-03-01",
+        "yhat": -7569228.040843289,
+        "yhat_lower": -7571775.212216736,
+        "yhat_upper": -7566653.488132134,
+        "model_used": "prophet"
+      }
+    ],
+    "meta": {
+      "model_used": "prophet",
+      "reason": "Sufficient history for Prophet.",
+      "warnings": [],
+      "n_points": 12,
+      "horizon_months": 6,
+      "value_col": "gst_liability"
+    }
+  },
+  "itc_eligible_amount": {
+    "history": [
+      {
+        "month": "2025-10-01",
+        "value": 90920.13200968521
+      },
+      {
+        "month": "2025-11-01",
+        "value": 62967.92041162226
+      },
+      {
+        "month": "2025-12-01",
+        "value": 62999.09698143663
+      },
+      {
+        "month": "2026-01-01",
+        "value": 160858.77313155765
+      },
+      {
+        "month": "2026-02-01",
+        "value": 902604.3176432605
+      },
+      {
+        "month": "2026-03-01",
+        "value": 605916.9885714285
+      },
+      {
+        "month": "2026-04-01",
+        "value": 121905.61896690876
+      },
+      {
+        "month": "2026-05-01",
+        "value": 63922.54558514931
+      },
+      {
+        "month": "2026-06-01",
+        "value": 151513.35155770782
+      },
+      {
+        "month": "2026-07-01",
+        "value": 78464.85477804679
+      },
+      {
+        "month": "2026-08-01",
+        "value": 88007.37619854721
+      },
+      {
+        "month": "2026-09-01",
+        "value": 75958.47805488297
+      }
+    ],
+    "forecast": [
+      {
+        "month": "2026-10-01",
+        "yhat": -9223217.04535985,
+        "yhat_lower": -9223342.805051835,
+        "yhat_upper": -9223085.565518256,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-11-01",
+        "yhat": -8106194.085667018,
+        "yhat_lower": -8106590.9687487595,
+        "yhat_upper": -8105768.668278635,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-12-01",
+        "yhat": -9218090.733785376,
+        "yhat_lower": -9218909.85142499,
+        "yhat_upper": -9217296.5889286,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-01-01",
+        "yhat": -7616924.6444127755,
+        "yhat_lower": -7618242.033089488,
+        "yhat_upper": -7615625.012579353,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-02-01",
+        "yhat": -8651392.613040667,
+        "yhat_lower": -8653328.2523537,
+        "yhat_upper": -8649505.009263445,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-03-01",
+        "yhat": -7569228.040843289,
+        "yhat_lower": -7571871.641687683,
+        "yhat_upper": -7566726.393930792,
+        "model_used": "prophet"
+      }
+    ],
+    "meta": {
+      "model_used": "prophet",
+      "reason": "Sufficient history for Prophet.",
+      "warnings": [],
+      "n_points": 12,
+      "horizon_months": 6,
+      "value_col": "itc_eligible_amount"
+    }
+  },
+  "txn_count": {
+    "history": [
+      {
+        "month": "2025-10-01",
+        "value": 26
+      },
+      {
+        "month": "2025-11-01",
+        "value": 29
+      },
+      {
+        "month": "2025-12-01",
+        "value": 22
+      },
+      {
+        "month": "2026-01-01",
+        "value": 28
+      },
+      {
+        "month": "2026-02-01",
+        "value": 26
+      },
+      {
+        "month": "2026-03-01",
+        "value": 19
+      },
+      {
+        "month": "2026-04-01",
+        "value": 35
+      },
+      {
+        "month": "2026-05-01",
+        "value": 23
+      },
+      {
+        "month": "2026-06-01",
+        "value": 22
+      },
+      {
+        "month": "2026-07-01",
+        "value": 20
+      },
+      {
+        "month": "2026-08-01",
+        "value": 24
+      },
+      {
+        "month": "2026-09-01",
+        "value": 26
+      }
+    ],
+    "forecast": [
+      {
+        "month": "2026-10-01",
+        "yhat": 63.949810157876115,
+        "yhat_lower": 63.94981012734887,
+        "yhat_upper": 63.949810183936485,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-11-01",
+        "yhat": 68.86334175313203,
+        "yhat_lower": 68.86334167768645,
+        "yhat_upper": 68.86334181893015,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2026-12-01",
+        "yhat": 44.52572352874701,
+        "yhat_lower": 44.52572338170152,
+        "yhat_upper": 44.52572365784061,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-01-01",
+        "yhat": 71.39910172354588,
+        "yhat_lower": 71.39910148967661,
+        "yhat_upper": 71.39910191546363,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-02-01",
+        "yhat": 55.38071051912527,
+        "yhat_lower": 55.38071020230463,
+        "yhat_upper": 55.38071079301518,
+        "model_used": "prophet"
+      },
+      {
+        "month": "2027-03-01",
+        "yhat": 60.382569834684446,
+        "yhat_lower": 60.38256940570453,
+        "yhat_upper": 60.382570206972055,
+        "model_used": "prophet"
+      }
+    ],
+    "meta": {
+      "model_used": "prophet",
+      "reason": "Sufficient history for Prophet.",
+      "warnings": [],
+      "n_points": 12,
+      "horizon_months": 6,
+      "value_col": "txn_count"
+    }
+  }
+}

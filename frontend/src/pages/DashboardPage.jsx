@@ -10,12 +10,9 @@ import {
 } from 'recharts';
 import { usePipeline } from '../context/PipelineContext';
 import {
-    getDashboardSummary, getSlabDistribution,
-    getAnomalyStatistics, getMonthlyTrends, getSlabWiseSpend
-} from '../api/analytics';
-import {
     Skeleton, Alert as MuiAlert, Button, Tooltip as MuiTooltip, Fade, Box
 } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const SLAB_COLORS = ['#059669', '#3B82F6', '#F59E0B', '#8B5CF6', '#F43F5E', '#06B6D4'];
 
@@ -51,6 +48,7 @@ const CustomTooltip = ({ active, payload, label }) => {
 const renderPieLabel = ({ name, percent }) => `${name} (${(percent * 100).toFixed(0)}%)`;
 
 export default function DashboardPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [summary, setSummary] = useState(null);
@@ -63,16 +61,16 @@ export default function DashboardPage() {
     const [anim, setAnim] = useState(false);
 
     useEffect(() => {
-        if (!uploadId) { navigate('/'); return; }
+        if (!uploadId) { navigate(to('/')); return; }
         const load = async () => {
             setLoading(true);
             try {
                 const [s, sl, as_, mt, ss] = await Promise.all([
-                    getDashboardSummary(uploadId),
-                    getSlabDistribution(uploadId),
-                    getAnomalyStatistics(uploadId),
-                    getMonthlyTrends(uploadId),
-                    getSlabWiseSpend(uploadId),
+                    api.getDashboardSummary(uploadId),
+                    api.getSlabDistribution(uploadId),
+                    api.getAnomalyStatistics(uploadId),
+                    api.getMonthlyTrends(uploadId),
+                    api.getSlabWiseSpend(uploadId),
                 ]);
                 setSummary(s.summary);
                 setSlabs(sl.slab_distribution);
@@ -136,7 +134,7 @@ export default function DashboardPage() {
                         variant="outlined"
                         size="small"
                         startIcon={<BarChart2 size={14} />}
-                        onClick={() => navigate('/kpi')}
+                        onClick={() => navigate(to('/kpi'))}
                         sx={{ textTransform: 'none', fontWeight: 600, fontSize: '0.8rem' }}
                     >
                         KPI Deep Dive

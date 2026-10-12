@@ -5,10 +5,8 @@ import {
     FileText, ChevronRight, Brain, ShieldAlert, BarChart2, X, Rocket
 } from 'lucide-react';
 import { usePipeline } from '../context/PipelineContext';
-import { uploadCSV } from '../api/classification';
-import { runAnomalyDetection } from '../api/anomaly';
-import { getReviewQueue } from '../api/analytics';
 import { LinearProgress, Alert as MuiAlert, Tooltip, Chip } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const PIPELINE_STEPS = [
     { id: 'upload', icon: <UploadCloud size={20} color="var(--accent-blue)" />, label: 'Upload CSV', desc: 'File validated & stored' },
@@ -18,6 +16,9 @@ const PIPELINE_STEPS = [
 ];
 
 export default function UploadPage() {
+    const { api, to, slots } = useDataSource();
+    // Demo mode swaps the dropzone for a sample-dataset panel
+    const UploadPanel = slots.uploadPanel;
     const navigate = useNavigate();
     const { setUploadId, setClassificationResult, setAnomalyResult, setPipelineStage, reset } = usePipeline();
     const fileInputRef = useRef();
@@ -53,8 +54,10 @@ export default function UploadPage() {
         setStepStatus(prev => ({ ...prev, [id]: status }));
 
     // ── Run full pipeline ────────────────────────────────────────
-    const runPipeline = useCallback(async () => {
-        if (!file || running) return;
+    const runPipeline = useCallback(async (fileOverride) => {
+        const inputFile = fileOverride instanceof Blob ? fileOverride : file;
+        if (!inputFile || running) return;
+        if (inputFile !== file) setFile(inputFile);
         reset();                    // clear old session data before new upload
         setRunning(true);
         setError(null);
@@ -67,7 +70,7 @@ export default function UploadPage() {
             setPipelineStage('uploading');
             let classData;
             try {
-                classData = await uploadCSV(file, (evt) => {
+                classData = await api.uploadCSV(inputFile, (evt) => {
                     setUploadProgress(Math.round((evt.loaded * 100) / evt.total));
                 });
                 markStep('upload', 'done');
@@ -92,7 +95,7 @@ export default function UploadPage() {
             setPipelineStage('detecting');
             let anomData;
             try {
-                anomData = await runAnomalyDetection(classData.upload_id);
+                anomData = await api.runAnomalyDetection(classData.upload_id);
             } catch (e) {
                 markStep('anomaly', 'error');
                 throw new Error(`Anomaly detection failed: ${e.response?.data?.detail || e.message}`);
@@ -106,7 +109,7 @@ export default function UploadPage() {
             markStep('analytics', 'done');
 
             // Pre-load the review queue entirely in the background so it's instantly instantly upon navigation
-            try { getReviewQueue(classData.upload_id).catch(() => { }); } catch (e) { }
+            try { api.getReviewQueue(classData.upload_id).catch(() => { }); } catch (e) { }
 
 
         } catch (err) {
@@ -128,8 +131,13 @@ export default function UploadPage() {
             </div>
 
             <div className="page-body">
+                {/* ── Demo sample panel (replaces the dropzone in demo mode) ── */}
+                {UploadPanel && !running && !allDone && (
+                    <UploadPanel onRun={runPipeline} disabled={running} />
+                )}
+
                 {/* ── Upload Zone ── */}
-                {!running && !allDone && (
+                {!UploadPanel && !running && !allDone && (
                     <div className="animate-fade">
                         <div
                             className={`upload-zone${drag ? ' drag-over' : ''}`}
@@ -319,7 +327,7 @@ export default function UploadPage() {
                                 <button className="btn btn-secondary" onClick={() => { setFile(null); setStepStatus({}); setCurrentStep(-1); setClassResult(null); setAnomalyResultLocal(null); setRunning(false); }}>
                                     Upload Another File
                                 </button>
-                                <button className="btn btn-primary btn-lg" onClick={() => navigate('/dashboard')}>
+                                <button className="btn btn-primary btn-lg" onClick={() => navigate(to('/dashboard'))}>
                                     <BarChart2 size={18} /> View Analytics Dashboard
                                 </button>
                             </div>

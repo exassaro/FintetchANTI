@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "total_records": 300,
+  "anomaly_count": 4,
+  "threshold_used": 0.4,
+  "avg_anomaly_score": 0.2374841384159373
+}

@@ -6,8 +6,8 @@ import {
     ResponsiveContainer, Legend
 } from 'recharts';
 import { usePipeline } from '../context/PipelineContext';
-import { getTimeSeries } from '../api/analytics';
 import { Skeleton, Alert as MuiAlert, Box } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const fmtINR = (v) =>
     new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(v);
@@ -43,6 +43,7 @@ const METRICS = [
 ];
 
 export default function TimeSeriesPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [metric, setMetric] = useState('total_expenses');
@@ -52,10 +53,10 @@ export default function TimeSeriesPage() {
     const [anim, setAnim] = useState(false);
 
     useEffect(() => {
-        if (!uploadId) { navigate('/'); return; }
+        if (!uploadId) { navigate(to('/')); return; }
         setLoading(true);
         setError(null);
-        getTimeSeries(uploadId, metric)
+        api.getTimeSeries(uploadId, metric)
             .then(r => setData(r))
             .catch(e => setError(e.response?.data?.detail || e.message))
             .finally(() => setLoading(false));

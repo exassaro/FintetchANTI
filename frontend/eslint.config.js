@@ -33,7 +33,7 @@ export default defineConfig([
   },
   // vite.config.js runs in Node.js — needs Node globals (process, __dirname, etc.)
   {
-    files: ['vite.config.js'],
+    files: ['vite.config.js', 'scripts/**/*.mjs'],
     languageOptions: {
       globals: globals.node,
     },

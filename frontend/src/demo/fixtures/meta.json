@@ -1,0 +1,6 @@
+{
+  "generated_at": "2026-10-12T07:23:05.393Z",
+  "source_csv": "auditron-sample-transactions.csv",
+  "schema": "A",
+  "rows": 300
+}

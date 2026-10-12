@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { usePipeline } from '../context/PipelineContext';
 import MarkdownMessage from '../components/MarkdownMessage';
-import { getReviewQueue, submitReviewDecision, clearReviewQueueCache, sendChatbotQuery } from '../api/analytics';
+import { EXPLAIN_PROMPTS } from './chatbotSuggestions';
 import {
     Dialog, DialogTitle, DialogContent, DialogContentText, DialogActions,
     Button, Snackbar, Alert, Chip, Tooltip, Fade, Skeleton,
@@ -13,11 +13,14 @@ import {
     Paper, Box, Typography, IconButton, Collapse, LinearProgress,
     Select, MenuItem, TablePagination
 } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const fmtINR = (v) =>
     new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(v ?? 0);
 
 export default function ReviewPage() {
+    const { api, to, mode } = useDataSource();
+    const isDemo = mode === 'demo';
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
 
@@ -46,12 +49,12 @@ export default function ReviewPage() {
     };
 
     const loadQueue = useCallback((forceRefresh = false) => {
-        if (!uploadId) { navigate('/'); return; }
-        if (forceRefresh === true) clearReviewQueueCache(uploadId);
+        if (!uploadId) { navigate(to('/')); return; }
+        if (forceRefresh === true) api.clearReviewQueueCache(uploadId);
 
         setLoading(true);
         setError(null);
-        getReviewQueue(uploadId, filterType || null)
+        api.getReviewQueue(uploadId, filterType || null)
             .then(r => {
                 setQueue(r.records || r.queue || []);
                 setPage(0);
@@ -74,10 +77,10 @@ export default function ReviewPage() {
         if (!enhancedReasons[rowIndex] && !loadingReasons[rowIndex]) {
             setLoadingReasons(prev => ({ ...prev, [rowIndex]: true }));
             const prompt = flagType === 'anomaly'
-                ? "Explain this anomaly in detail."
-                : "Explain why this item has a low confidence GST classification.";
+                ? EXPLAIN_PROMPTS.anomaly
+                : EXPLAIN_PROMPTS.low_confidence;
 
-            sendChatbotQuery(uploadId, prompt, rowIndex)
+            api.sendChatbotQuery(uploadId, prompt, rowIndex)
                 .then(r => {
                     setEnhancedReasons(prev => ({ ...prev, [rowIndex]: r.response }));
                 })
@@ -107,7 +110,7 @@ export default function ReviewPage() {
 
         for (const [rIdx, decision] of entries) {
             try {
-                await submitReviewDecision(uploadId, {
+                await api.submitReviewDecision(uploadId, {
                     row_index: parseInt(rIdx, 10),
                     decision,
                     rationale: decision === 'CONFIRMED' ? 'Confirmed anomaly' : 'Not an anomaly',
@@ -124,7 +127,9 @@ export default function ReviewPage() {
         if (errorCount > 0) {
             showSnackbar(`Submitted, but encountered ${errorCount} errors.`, 'error');
         } else {
-            showSnackbar('All changes submitted and analytics updated!', 'success');
+            showSnackbar(isDemo
+                ? 'Decisions saved to this demo session only. Nothing was submitted.'
+                : 'All changes submitted and analytics updated!', 'success');
         }
 
         setPendingDecisions({});
@@ -183,9 +188,18 @@ export default function ReviewPage() {
                 </DialogTitle>
                 <DialogContent>
                     <DialogContentText sx={{ fontSize: '0.9rem', lineHeight: 1.6 }}>
-                        Are you sure you want to permanently submit your{' '}
-                        <strong>{Object.keys(pendingDecisions).length}</strong> pending reviews?
-                        The underlying analytical dataset and caches will be refreshed.
+                        {isDemo ? (
+                            <>
+                                Apply your <strong>{Object.keys(pendingDecisions).length}</strong> pending reviews
+                                to this demo session? Demo decisions stay in your browser and are never submitted.
+                            </>
+                        ) : (
+                            <>
+                                Are you sure you want to permanently submit your{' '}
+                                <strong>{Object.keys(pendingDecisions).length}</strong> pending reviews?
+                                The underlying analytical dataset and caches will be refreshed.
+                            </>
+                        )}
                     </DialogContentText>
                     {batchSubmitting && <LinearProgress sx={{ mt: 2 }} />}
                 </DialogContent>
@@ -266,6 +280,12 @@ export default function ReviewPage() {
             </div>
 
             <div className="page-body">
+                {isDemo && (
+                    <Alert severity="info" sx={{ mb: 2 }}>
+                        Demo mode: confirm or dismiss flags to see how the review workflow works. Decisions stay
+                        in this browser and are never submitted. Saved AI explanations are available for a few rows.
+                    </Alert>
+                )}
                 {error && (
                     <Alert severity="error" sx={{ mb: 2 }}>
                         <AlertTriangle size={16} style={{ display: 'inline', marginRight: 6 }} /> {error}

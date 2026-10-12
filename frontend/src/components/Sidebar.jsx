@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import logoUrl from '../assets/logo.svg';
 import { usePipeline } from '../context/PipelineContext';
+import { useDataSource } from '../data/DataSourceContext';
 import { Tooltip, Chip, Box, Typography, LinearProgress, Fade } from '@mui/material';
 
 const navItems = [
@@ -13,7 +14,7 @@ const navItems = [
         section: 'Pipeline',
         items: [
             { to: '/', icon: UploadCloud, label: 'Upload & Process', always: true },
-            { to: '/news', icon: Globe, label: 'Live News', always: true },
+            { to: '/news', icon: Globe, label: 'Live News', always: true, feature: 'news' },
         ]
     },
     {
@@ -36,7 +37,7 @@ const navItems = [
     {
         section: 'MLOps',
         items: [
-            { to: '/retraining', icon: RotateCcw, label: 'Retraining', always: true },
+            { to: '/retraining', icon: RotateCcw, label: 'Retraining', always: true, feature: 'retraining', lockedLabel: 'Account only' },
         ]
     }
 ];
@@ -49,6 +50,7 @@ const stageReached = (current, required) => {
 
 export default function Sidebar() {
     const { pipelineStage, uploadId } = usePipeline();
+    const { to, features, mode } = useDataSource();
 
     const steps = [
         { label: 'Upload CSV', stage: 'uploading' },
@@ -83,13 +85,15 @@ export default function Sidebar() {
                 {navItems.map(section => (
                     <div key={section.section}>
                         <div className="nav-section-label">{section.section}</div>
-                        {section.items.map(item => {
+                        {section.items.filter(item => !item.feature || features[item.feature] || item.lockedLabel).map(item => {
+                            // Feature-locked items (e.g. retraining in demo) stay visible and link to an explanation page
+                            const isLocked = item.feature && !features[item.feature];
                             const isDisabled = item.requiresStage && !stageReached(pipelineStage, item.requiresStage);
                             const Icon = item.icon;
                             const navContent = (
                                 <NavLink
                                     key={item.to}
-                                    to={item.to}
+                                    to={to(item.to)}
                                     end={item.to === '/'}
                                     className={({ isActive }) =>
                                         `nav-item${isActive ? ' active' : ''}${isDisabled ? ' disabled' : ''}`
@@ -98,6 +102,19 @@ export default function Sidebar() {
                                 >
                                     <Icon className="nav-icon" size={17} />
                                     {item.label}
+                                    {isLocked && (
+                                        <Chip
+                                            label={item.lockedLabel}
+                                            size="small"
+                                            sx={{
+                                                ml: 'auto', height: 20, fontSize: '0.58rem',
+                                                fontWeight: 700, letterSpacing: '0.05em',
+                                                background: 'var(--bg-primary)', color: 'var(--text-muted)',
+                                                border: '1px solid var(--border)',
+                                                '& .MuiChip-label': { px: 0.7 },
+                                            }}
+                                        />
+                                    )}
                                     {isDisabled && (
                                         <Chip
                                             label="Pending"
@@ -128,7 +145,7 @@ export default function Sidebar() {
                             );
 
                             return isDisabled ? (
-                                <Tooltip key={item.to} title="Upload & process a CSV first" arrow placement="right">
+                                <Tooltip key={item.to} title={mode === 'demo' ? 'Run the demo analysis first' : 'Upload & process a CSV first'} arrow placement="right">
                                     <span>{navContent}</span>
                                 </Tooltip>
                             ) : (

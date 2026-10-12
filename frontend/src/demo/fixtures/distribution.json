@@ -1,0 +1,555 @@
+{
+  "vendors": {
+    "5": {
+      "upload_id": "demo-sample",
+      "metric": "vendor_spend",
+      "total_spend": 12641941.94,
+      "top_n": 5,
+      "data": [
+        {
+          "vendor_name": "royal wheels motors",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "vendor_name": "hariyali farm fresh supplies",
+          "total_spend": 1989890.79,
+          "percentage": 15.74
+        },
+        {
+          "vendor_name": "shanti realty holdings",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "vendor_name": "techno hub electronics",
+          "total_spend": 992730,
+          "percentage": 7.85
+        },
+        {
+          "vendor_name": "pixel kraft media agency",
+          "total_spend": 689470,
+          "percentage": 5.45
+        }
+      ]
+    },
+    "10": {
+      "upload_id": "demo-sample",
+      "metric": "vendor_spend",
+      "total_spend": 12641941.94,
+      "top_n": 10,
+      "data": [
+        {
+          "vendor_name": "royal wheels motors",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "vendor_name": "hariyali farm fresh supplies",
+          "total_spend": 1989890.79,
+          "percentage": 15.74
+        },
+        {
+          "vendor_name": "shanti realty holdings",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "vendor_name": "techno hub electronics",
+          "total_spend": 992730,
+          "percentage": 7.85
+        },
+        {
+          "vendor_name": "pixel kraft media agency",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "vendor_name": "pragati office stationers",
+          "total_spend": 618054.6799999999,
+          "percentage": 4.89
+        },
+        {
+          "vendor_name": "woodcraft interiors",
+          "total_spend": 560649.4,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "desai legal advisors",
+          "total_spend": 560230.86,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "raksha facility services",
+          "total_spend": 380310,
+          "percentage": 3.01
+        },
+        {
+          "vendor_name": "yatra desk travel services",
+          "total_spend": 300241.93,
+          "percentage": 2.37
+        }
+      ]
+    },
+    "15": {
+      "upload_id": "demo-sample",
+      "metric": "vendor_spend",
+      "total_spend": 12641941.94,
+      "top_n": 15,
+      "data": [
+        {
+          "vendor_name": "royal wheels motors",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "vendor_name": "hariyali farm fresh supplies",
+          "total_spend": 1989890.79,
+          "percentage": 15.74
+        },
+        {
+          "vendor_name": "shanti realty holdings",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "vendor_name": "techno hub electronics",
+          "total_spend": 992730,
+          "percentage": 7.85
+        },
+        {
+          "vendor_name": "pixel kraft media agency",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "vendor_name": "pragati office stationers",
+          "total_spend": 618054.6799999999,
+          "percentage": 4.89
+        },
+        {
+          "vendor_name": "woodcraft interiors",
+          "total_spend": 560649.4,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "desai legal advisors",
+          "total_spend": 560230.86,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "raksha facility services",
+          "total_spend": 380310,
+          "percentage": 3.01
+        },
+        {
+          "vendor_name": "yatra desk travel services",
+          "total_spend": 300241.93,
+          "percentage": 2.37
+        },
+        {
+          "vendor_name": "arogya diagnostic centre",
+          "total_spend": 273890,
+          "percentage": 2.17
+        },
+        {
+          "vendor_name": "nilgiri provisions mart",
+          "total_spend": 254976.56,
+          "percentage": 2.02
+        },
+        {
+          "vendor_name": "sahyadri cab services",
+          "total_spend": 205513.71,
+          "percentage": 1.63
+        },
+        {
+          "vendor_name": "cash",
+          "total_spend": 200000,
+          "percentage": 1.58
+        },
+        {
+          "vendor_name": "nimbus cloud hosting",
+          "total_spend": 193146.28,
+          "percentage": 1.53
+        }
+      ]
+    },
+    "20": {
+      "upload_id": "demo-sample",
+      "metric": "vendor_spend",
+      "total_spend": 12641941.94,
+      "top_n": 20,
+      "data": [
+        {
+          "vendor_name": "royal wheels motors",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "vendor_name": "hariyali farm fresh supplies",
+          "total_spend": 1989890.79,
+          "percentage": 15.74
+        },
+        {
+          "vendor_name": "shanti realty holdings",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "vendor_name": "techno hub electronics",
+          "total_spend": 992730,
+          "percentage": 7.85
+        },
+        {
+          "vendor_name": "pixel kraft media agency",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "vendor_name": "pragati office stationers",
+          "total_spend": 618054.6799999999,
+          "percentage": 4.89
+        },
+        {
+          "vendor_name": "woodcraft interiors",
+          "total_spend": 560649.4,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "desai legal advisors",
+          "total_spend": 560230.86,
+          "percentage": 4.43
+        },
+        {
+          "vendor_name": "raksha facility services",
+          "total_spend": 380310,
+          "percentage": 3.01
+        },
+        {
+          "vendor_name": "yatra desk travel services",
+          "total_spend": 300241.93,
+          "percentage": 2.37
+        },
+        {
+          "vendor_name": "arogya diagnostic centre",
+          "total_spend": 273890,
+          "percentage": 2.17
+        },
+        {
+          "vendor_name": "nilgiri provisions mart",
+          "total_spend": 254976.56,
+          "percentage": 2.02
+        },
+        {
+          "vendor_name": "sahyadri cab services",
+          "total_spend": 205513.71,
+          "percentage": 1.63
+        },
+        {
+          "vendor_name": "cash",
+          "total_spend": 200000,
+          "percentage": 1.58
+        },
+        {
+          "vendor_name": "nimbus cloud hosting",
+          "total_spend": 193146.28,
+          "percentage": 1.53
+        },
+        {
+          "vendor_name": "kaveri textile traders",
+          "total_spend": 162367.2,
+          "percentage": 1.28
+        },
+        {
+          "vendor_name": "saraswati vocational institute",
+          "total_spend": 144614.33,
+          "percentage": 1.14
+        },
+        {
+          "vendor_name": "swiftnet broadband services",
+          "total_spend": 141180.07,
+          "percentage": 1.12
+        },
+        {
+          "vendor_name": "annapurna grain merchants",
+          "total_spend": 124503.09999999999,
+          "percentage": 0.98
+        },
+        {
+          "vendor_name": "fizz beverage distributors",
+          "total_spend": 116128.88,
+          "percentage": 0.92
+        }
+      ]
+    }
+  },
+  "categories": {
+    "5": {
+      "upload_id": "demo-sample",
+      "metric": "category_spend",
+      "total_spend": 12641941.94,
+      "top_n": 5,
+      "data": [
+        {
+          "category": "vehicles",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "category": "food groceries",
+          "total_spend": 2426800.18,
+          "percentage": 19.2
+        },
+        {
+          "category": "office supplies",
+          "total_spend": 1341071.28,
+          "percentage": 10.61
+        },
+        {
+          "category": "rent",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "category": "electronics",
+          "total_spend": 1066730,
+          "percentage": 8.44
+        }
+      ]
+    },
+    "10": {
+      "upload_id": "demo-sample",
+      "metric": "category_spend",
+      "total_spend": 12641941.94,
+      "top_n": 10,
+      "data": [
+        {
+          "category": "vehicles",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "category": "food groceries",
+          "total_spend": 2426800.18,
+          "percentage": 19.2
+        },
+        {
+          "category": "office supplies",
+          "total_spend": 1341071.28,
+          "percentage": 10.61
+        },
+        {
+          "category": "rent",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "category": "electronics",
+          "total_spend": 1066730,
+          "percentage": 8.44
+        },
+        {
+          "category": "professional services",
+          "total_spend": 1018540.86,
+          "percentage": 8.06
+        },
+        {
+          "category": "marketing",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "category": "travel",
+          "total_spend": 505755.64,
+          "percentage": 4
+        },
+        {
+          "category": "software",
+          "total_spend": 277646.28,
+          "percentage": 2.2
+        },
+        {
+          "category": "healthcare",
+          "total_spend": 273890,
+          "percentage": 2.17
+        }
+      ]
+    },
+    "15": {
+      "upload_id": "demo-sample",
+      "metric": "category_spend",
+      "total_spend": 12641941.94,
+      "top_n": 15,
+      "data": [
+        {
+          "category": "vehicles",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "category": "food groceries",
+          "total_spend": 2426800.18,
+          "percentage": 19.2
+        },
+        {
+          "category": "office supplies",
+          "total_spend": 1341071.28,
+          "percentage": 10.61
+        },
+        {
+          "category": "rent",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "category": "electronics",
+          "total_spend": 1066730,
+          "percentage": 8.44
+        },
+        {
+          "category": "professional services",
+          "total_spend": 1018540.86,
+          "percentage": 8.06
+        },
+        {
+          "category": "marketing",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "category": "travel",
+          "total_spend": 505755.64,
+          "percentage": 4
+        },
+        {
+          "category": "software",
+          "total_spend": 277646.28,
+          "percentage": 2.2
+        },
+        {
+          "category": "healthcare",
+          "total_spend": 273890,
+          "percentage": 2.17
+        },
+        {
+          "category": "miscellaneous",
+          "total_spend": 200000,
+          "percentage": 1.58
+        },
+        {
+          "category": "logistics",
+          "total_spend": 186483.26,
+          "percentage": 1.48
+        },
+        {
+          "category": "education",
+          "total_spend": 144614.33,
+          "percentage": 1.14
+        },
+        {
+          "category": "utilities",
+          "total_spend": 141180.07,
+          "percentage": 1.12
+        },
+        {
+          "category": "beverages",
+          "total_spend": 116128.88,
+          "percentage": 0.92
+        }
+      ]
+    },
+    "20": {
+      "upload_id": "demo-sample",
+      "metric": "category_spend",
+      "total_spend": 12641941.94,
+      "top_n": 20,
+      "data": [
+        {
+          "category": "vehicles",
+          "total_spend": 2850000,
+          "percentage": 22.54
+        },
+        {
+          "category": "food groceries",
+          "total_spend": 2426800.18,
+          "percentage": 19.2
+        },
+        {
+          "category": "office supplies",
+          "total_spend": 1341071.28,
+          "percentage": 10.61
+        },
+        {
+          "category": "rent",
+          "total_spend": 1280000,
+          "percentage": 10.13
+        },
+        {
+          "category": "electronics",
+          "total_spend": 1066730,
+          "percentage": 8.44
+        },
+        {
+          "category": "professional services",
+          "total_spend": 1018540.86,
+          "percentage": 8.06
+        },
+        {
+          "category": "marketing",
+          "total_spend": 689470,
+          "percentage": 5.45
+        },
+        {
+          "category": "travel",
+          "total_spend": 505755.64,
+          "percentage": 4
+        },
+        {
+          "category": "software",
+          "total_spend": 277646.28,
+          "percentage": 2.2
+        },
+        {
+          "category": "healthcare",
+          "total_spend": 273890,
+          "percentage": 2.17
+        },
+        {
+          "category": "miscellaneous",
+          "total_spend": 200000,
+          "percentage": 1.58
+        },
+        {
+          "category": "logistics",
+          "total_spend": 186483.26,
+          "percentage": 1.48
+        },
+        {
+          "category": "education",
+          "total_spend": 144614.33,
+          "percentage": 1.14
+        },
+        {
+          "category": "utilities",
+          "total_spend": 141180.07,
+          "percentage": 1.12
+        },
+        {
+          "category": "beverages",
+          "total_spend": 116128.88,
+          "percentage": 0.92
+        },
+        {
+          "category": "repairs maintenance",
+          "total_spend": 109776.23,
+          "percentage": 0.87
+        },
+        {
+          "category": "hospitality",
+          "total_spend": 13854.93,
+          "percentage": 0.11
+        }
+      ]
+    }
+  }
+}

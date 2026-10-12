@@ -1,0 +1,25 @@
+{
+  "financial": {
+    "upload_id": "demo-sample",
+    "financial_kpis": {
+      "total_expenses": 12641941.94,
+      "net_amount": 10175902.49,
+      "total_gst_liability": 2466039.45,
+      "total_itc_eligible": 2466039.45,
+      "net_gst_payable": 0,
+      "effective_tax_rate": 0.1951,
+      "itc_utilization_ratio": 1
+    }
+  },
+  "compliance": {
+    "upload_id": "demo-sample",
+    "compliance_kpis": {
+      "total_transactions": 300,
+      "anomaly_rate": 0.0133,
+      "high_severity_ratio": 0,
+      "low_confidence_ratio": 0.9933,
+      "reviewed_ratio": 0,
+      "compliance_risk_score": 3040
+    }
+  }
+}

@@ -6,8 +6,8 @@ import {
     CartesianGrid, ResponsiveContainer, ReferenceLine
 } from 'recharts';
 import { usePipeline } from '../context/PipelineContext';
-import { getForecast } from '../api/analytics';
 import { Skeleton, Box } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const fmtINR = (v) =>
     new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(v);
@@ -42,6 +42,7 @@ const METRICS = [
 ];
 
 export default function ForecastPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [metric, setMetric] = useState('total_expenses');
@@ -52,10 +53,10 @@ export default function ForecastPage() {
     const [anim, setAnim] = useState(false);
 
     const load = () => {
-        if (!uploadId) { navigate('/'); return; }
+        if (!uploadId) { navigate(to('/')); return; }
         setLoading(true);
         setError(null);
-        getForecast(uploadId, metric, excludeAnomalies)
+        api.getForecast(uploadId, metric, excludeAnomalies)
             .then(r => setData(r))
             .catch(e => setError(e.response?.data?.detail || e.message))
             .finally(() => setLoading(false));

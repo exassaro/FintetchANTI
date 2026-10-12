@@ -2,25 +2,20 @@ import { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Send, Loader2, Bot, User, Sparkles, Lightbulb, AlertTriangle } from 'lucide-react';
 import { usePipeline } from '../context/PipelineContext';
-import { sendChatbotQuery } from '../api/analytics';
 import {
     Avatar, Chip, IconButton, Tooltip, Paper, Typography,
     Box, Fade, Grow
 } from '@mui/material';
 import logoUrl from '../assets/logogreen.svg';
 import MarkdownMessage from '../components/MarkdownMessage';
+import { SUGGESTIONS } from './chatbotSuggestions';
+import { useDataSource } from '../data/DataSourceContext';
 
-const SUGGESTIONS = [
-    'What is the total GST liability?',
-    'List the top 5 vendors by spend',
-    'Which transactions have the highest anomaly score?',
-    'How many low confidence transactions are there?',
-    'Show me the GST slab distribution',
-];
 
 const formatTime = (d) => d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
 
 export default function ChatbotPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [messages, setMessages] = useState([
@@ -36,7 +31,7 @@ export default function ChatbotPage() {
     const inputRef = useRef();
 
     useEffect(() => {
-        if (!uploadId) { navigate('/'); }
+        if (!uploadId) { navigate(to('/')); }
     }, [uploadId]);
 
     useEffect(() => {
@@ -51,7 +46,7 @@ export default function ChatbotPage() {
         setLoading(true);
 
         try {
-            const res = await sendChatbotQuery(uploadId, query);
+            const res = await api.sendChatbotQuery(uploadId, query);
             const botMsg = {
                 role: 'bot',
                 content: res.response || res.answer || JSON.stringify(res),

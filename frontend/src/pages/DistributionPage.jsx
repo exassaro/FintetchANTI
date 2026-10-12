@@ -6,8 +6,8 @@ import {
     ResponsiveContainer, PieChart, Pie, Legend
 } from 'recharts';
 import { usePipeline } from '../context/PipelineContext';
-import { getVendorDistribution, getCategoryDistribution } from '../api/analytics';
 import { Skeleton, Box } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const COLORS = ['#059669', '#3B82F6', '#F59E0B', '#8B5CF6', '#F43F5E', '#06B6D4', '#6366F1', '#10B981', '#FB923C', '#A855F7'];
 
@@ -33,6 +33,7 @@ const CustomTooltip = ({ active, payload, label }) => {
 };
 
 export default function DistributionPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [topN, setTopN] = useState(10);
@@ -43,9 +44,9 @@ export default function DistributionPage() {
     const [anim, setAnim] = useState(false);
 
     useEffect(() => {
-        if (!uploadId) { navigate('/'); return; }
+        if (!uploadId) { navigate(to('/')); return; }
         setLoading(true);
-        Promise.all([getVendorDistribution(uploadId, topN), getCategoryDistribution(uploadId, topN)])
+        Promise.all([api.getVendorDistribution(uploadId, topN), api.getCategoryDistribution(uploadId, topN)])
             .then(([v, c]) => {
                 setVendors(v);
                 setCategories(c);

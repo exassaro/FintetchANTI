@@ -1,0 +1,106 @@
+{
+  "summary": {
+    "upload_id": "demo-sample",
+    "summary": {
+      "total_transactions": 300,
+      "total_spend": 12641941.94,
+      "anomaly_count": 4,
+      "anomaly_rate": 0.0133,
+      "avg_confidence": 0.4588,
+      "pending_review_count": 300,
+      "reviewed_count": 0
+    }
+  },
+  "slabs": {
+    "upload_id": "demo-sample",
+    "slab_distribution": {
+      "0": 1,
+      "5": 85,
+      "18": 210,
+      "40": 4
+    }
+  },
+  "slabSpend": {
+    "upload_id": "demo-sample",
+    "slab_spend": {
+      "0": 1740.91,
+      "5": 1125492.01,
+      "18": 6589019.02,
+      "40": 4925690
+    }
+  },
+  "anomalies": {
+    "upload_id": "demo-sample",
+    "anomaly_stats": {
+      "avg_anomaly_score": 0.2375,
+      "high_severity": 0,
+      "medium_severity": 3,
+      "low_severity": 1
+    }
+  },
+  "monthly": {
+    "upload_id": "demo-sample",
+    "monthly_trends": [
+      {
+        "month": "2025-10",
+        "total_spend": 578295.14,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2025-11",
+        "total_spend": 494954.12,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2025-12",
+        "total_spend": 473780.34,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-01",
+        "total_spend": 1090387.99,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-02",
+        "total_spend": 3488056.7399999998,
+        "anomaly_count": 2
+      },
+      {
+        "month": "2026-03",
+        "total_spend": 2385220.2600000002,
+        "anomaly_count": 1
+      },
+      {
+        "month": "2026-04",
+        "total_spend": 789752.2,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-05",
+        "total_spend": 522115.52,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-06",
+        "total_spend": 1046336.22,
+        "anomaly_count": 1
+      },
+      {
+        "month": "2026-07",
+        "total_spend": 540716.83,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-08",
+        "total_spend": 612078.39,
+        "anomaly_count": 0
+      },
+      {
+        "month": "2026-09",
+        "total_spend": 620248.19,
+        "anomaly_count": 0
+      }
+    ]
+  }
+}

@@ -1,8 +1,11 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { PipelineProvider } from './context/PipelineContext';
+import { DataSourceProvider } from './data/DataSourceContext';
+import { liveApi } from './data/liveDataSource';
 import Layout from './components/Layout';
+import AccountActions from './components/AccountActions';
 import LoginPage from './pages/LoginPage';
 import UploadPage from './pages/UploadPage';
 import DashboardPage from './pages/DashboardPage';
@@ -14,6 +17,17 @@ import ReviewPage from './pages/ReviewPage';
 import ChatbotPage from './pages/ChatbotPage';
 import NewsPage from './pages/NewsPage';
 import RetrainingPage from './pages/RetrainingPage';
+
+// Public demo: lazy-loaded so its fixtures stay out of the main bundle, and
+// mounted outside AuthProvider so it never calls the auth service.
+const DemoApp = lazy(() => import('./demo/DemoApp'));
+
+const Loading = ({ label }) => (
+    <div className="loading-overlay">
+        <div className="spinner spinner-lg" />
+        <p>{label}</p>
+    </div>
+);
 
 function ProtectedRoutes() {
   const { isAuthenticated, loading } = useAuth();
@@ -28,9 +42,10 @@ function ProtectedRoutes() {
   if (!isAuthenticated) return <LoginPage />;
 
   return (
+    <DataSourceProvider api={liveApi} mode="live">
     <PipelineProvider>
       <Routes>
-        <Route element={<Layout />}>
+        <Route element={<Layout headerActions={<AccountActions />} />}>
           <Route path="/" element={<UploadPage />} />
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/kpi" element={<KPIPage />} />
@@ -45,17 +60,31 @@ function ProtectedRoutes() {
         </Route>
       </Routes>
     </PipelineProvider>
+    </DataSourceProvider>
   );
 }
 
 export default function App() {
   return (
     <BrowserRouter>
-      <AuthProvider>
-        <Routes>
-          <Route path="/*" element={<ProtectedRoutes />} />
-        </Routes>
-      </AuthProvider>
+      <Routes>
+        <Route
+          path="/demo/*"
+          element={
+            <Suspense fallback={<Loading label="Loading demo…" />}>
+              <DemoApp />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/*"
+          element={
+            <AuthProvider>
+              <ProtectedRoutes />
+            </AuthProvider>
+          }
+        />
+      </Routes>
     </BrowserRouter>
   );
 }

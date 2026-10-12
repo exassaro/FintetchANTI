@@ -3,12 +3,12 @@ import {
     RefreshCw, Play, CheckCircle, XCircle, Clock, Loader2,
     Zap, TrendingUp, Award, AlertTriangle, RotateCcw
 } from 'lucide-react';
-import { triggerRetraining, getRetrainingJobs } from '../api/retraining';
 import {
     Button, Chip, Tooltip, Fade, Snackbar, Alert,
     Box, Typography, LinearProgress, Select, MenuItem,
     Dialog, DialogTitle, DialogContent, DialogContentText, DialogActions,
 } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const SCHEMAS = ['A', 'B', 'C', 'D'];
 
@@ -27,6 +27,7 @@ const fmtDate = (d) => {
 };
 
 export default function RetrainingPage() {
+    const { api } = useDataSource();
     const [jobs, setJobs] = useState([]);
     const [totalJobs, setTotalJobs] = useState(0);
     const [loading, setLoading] = useState(true);
@@ -40,7 +41,7 @@ export default function RetrainingPage() {
 
     const loadJobs = useCallback(() => {
         setLoading(true);
-        getRetrainingJobs(filterSchema || null, 50)
+        api.getRetrainingJobs(filterSchema || null, 50)
             .then(data => {
                 setJobs(data.jobs || []);
                 setTotalJobs(data.total || 0);
@@ -63,7 +64,7 @@ export default function RetrainingPage() {
         setConfirmOpen(false);
         setTriggering(true);
         try {
-            const data = await triggerRetraining(triggerTarget, 'frontend_admin');
+            const data = await api.triggerRetraining(triggerTarget, 'frontend_admin');
             showSnackbar(data.message || 'Retraining triggered!', 'success');
             setTimeout(loadJobs, 1500);
         } catch (e) {

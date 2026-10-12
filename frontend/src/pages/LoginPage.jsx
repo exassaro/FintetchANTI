@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { loginUser } from '../api/auth';
 import { getFinancialNews } from '../api/analytics';
-import { LogIn, AlertTriangle, Loader2, Lock, Mail, BarChart2, ShieldCheck, Brain, Sun, Moon } from 'lucide-react';
+import { Link as RouterLink } from 'react-router-dom';
+import { LogIn, AlertTriangle, Loader2, Lock, Mail, BarChart2, ShieldCheck, Brain, Sun, Moon, PlayCircle } from 'lucide-react';
 import { IconButton, Tooltip, Fade } from '@mui/material';
 import logoUrl from '../assets/logo.svg';
 import ContactAdminPopover from '../components/ContactAdminPopover';
@@ -346,6 +347,16 @@ export default function LoginPage() {
                             )}
                         </button>
                     </form>
+
+                    {/* Public demo entry point */}
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 10, margin: '22px 0 0', color: 'var(--text-muted)', fontSize: '0.72rem' }}>
+                        <div style={{ flex: 1, height: 1, background: 'var(--border)' }} />
+                        No account yet?
+                        <div style={{ flex: 1, height: 1, background: 'var(--border)' }} />
+                    </div>
+                    <RouterLink to="/demo" className="btn btn-secondary" style={{ marginTop: 14, justifyContent: 'center', textDecoration: 'none' }}>
+                        <PlayCircle size={16} /> Try the demo
+                    </RouterLink>
 
                     {/* Footer */}
                     <div style={{

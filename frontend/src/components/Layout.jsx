@@ -2,12 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import { usePipeline } from '../context/PipelineContext';
-import { useAuth } from '../context/AuthContext';
+import { useDataSource } from '../data/DataSourceContext';
 import {
-    AppBar, Toolbar, Typography, Chip, Button, Avatar,
-    Tooltip, Divider, Box, Fade, IconButton
+    AppBar, Toolbar, Typography, Chip,
+    Tooltip, Box, Fade, IconButton
 } from '@mui/material';
-import { LogOut, User, Zap, Moon, Sun } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 
 const PAGE_TITLES = {
     '/': { title: 'Upload & Process', sub: 'Pipeline' },
@@ -22,11 +22,16 @@ const PAGE_TITLES = {
     '/retraining': { title: 'Model Retraining', sub: 'MLOps' },
 };
 
-export default function Layout() {
+/**
+ * App shell shared by the live app and the demo.
+ * - headerActions: right-hand top bar content (account chip / demo chip)
+ * - banner: optional strip rendered above the top bar (demo mode notice)
+ */
+export default function Layout({ headerActions = null, banner = null }) {
     const location = useLocation();
     const { uploadId } = usePipeline();
-    const { user, logout } = useAuth();
-    const meta = PAGE_TITLES[location.pathname] || { title: 'Auditron', sub: '' };
+    const { stripBase } = useDataSource();
+    const meta = PAGE_TITLES[stripBase(location.pathname)] || { title: 'Auditron', sub: '' };
 
     const [isDark, setIsDark] = useState(() => {
         return localStorage.getItem('app-theme') === 'dark' || document.documentElement.getAttribute('data-theme') === 'dark';
@@ -54,6 +59,7 @@ export default function Layout() {
                         zIndex: 50,
                     }}
                 >
+                    {banner}
                     <Toolbar variant="dense" sx={{ minHeight: 52, px: '30px !important', justifyContent: 'space-between' }}>
                         {/* Breadcrumb */}
                         <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.8 }}>
@@ -105,73 +111,7 @@ export default function Layout() {
                                 </Fade>
                             )}
 
-                            {user && (
-                                <Tooltip title={`${user.username}${user.is_admin ? ' (Administrator)' : ''}`} arrow placement="bottom">
-                                    <Chip
-                                        size="small"
-                                        avatar={
-                                            <Avatar sx={{
-                                                width: 22, height: 22,
-                                                background: 'linear-gradient(135deg, #059669, #10B981)',
-                                                fontSize: '0.65rem',
-                                                fontWeight: 700,
-                                            }}>
-                                                {user.username?.charAt(0).toUpperCase()}
-                                            </Avatar>
-                                        }
-                                        label={
-                                            <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}>
-                                                {user.username}
-                                                {user.is_admin && (
-                                                    <Chip
-                                                        label="ADMIN"
-                                                        size="small"
-                                                        sx={{
-                                                            height: 16, fontSize: '0.55rem',
-                                                            fontWeight: 800,
-                                                            background: '#EEF2FF', color: '#6366F1',
-                                                            '& .MuiChip-label': { px: 0.6 },
-                                                        }}
-                                                    />
-                                                )}
-                                            </Box>
-                                        }
-                                        sx={{
-                                            background: 'var(--bg-primary)',
-                                            border: '1px solid var(--border)',
-                                            color: 'var(--text-secondary)',
-                                            fontWeight: 500,
-                                            fontSize: '0.78rem',
-                                            height: 30,
-                                        }}
-                                    />
-                                </Tooltip>
-                            )}
-
-                            <Tooltip title="Sign out of your account" arrow placement="bottom">
-                                <Button
-                                    variant="outlined"
-                                    size="small"
-                                    onClick={logout}
-                                    startIcon={<LogOut size={13} />}
-                                    sx={{
-                                        borderColor: 'var(--border)',
-                                        color: 'var(--text-muted)',
-                                        fontWeight: 500,
-                                        fontSize: '0.75rem',
-                                        textTransform: 'none',
-                                        minWidth: 'auto',
-                                        px: 1.5, py: 0.4,
-                                        '&:hover': {
-                                            borderColor: 'var(--accent-rose)',
-                                            color: 'var(--accent-rose)',
-                                            background: 'var(--accent-rose-lt)',
-                                        },
-                                    }}
-                                >
-                                    Sign Out
-                                </Button>
-                            </Tooltip>
+                            {headerActions}
 
                             <Tooltip title="Toggle Dark Theme" arrow placement="bottom">
                                 <IconButton

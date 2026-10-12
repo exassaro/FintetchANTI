@@ -6,8 +6,8 @@ import {
     BarChart, Bar, XAxis, YAxis, Tooltip, Cell
 } from 'recharts';
 import { usePipeline } from '../context/PipelineContext';
-import { getFinancialKPIs, getComplianceKPIs, exportSummaryCSV } from '../api/analytics';
 import { Skeleton, Alert as MuiAlert, Box } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 const fmtINR = (v) =>
     new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(v);
@@ -31,6 +31,7 @@ const CustomTooltip = ({ active, payload, label }) => {
 };
 
 export default function KPIPage() {
+    const { api, to } = useDataSource();
     const { uploadId } = usePipeline();
     const navigate = useNavigate();
     const [fin, setFin] = useState(null);
@@ -40,8 +41,8 @@ export default function KPIPage() {
     const [anim, setAnim] = useState(false);
 
     useEffect(() => {
-        if (!uploadId) { navigate('/'); return; }
-        Promise.all([getFinancialKPIs(uploadId), getComplianceKPIs(uploadId)])
+        if (!uploadId) { navigate(to('/')); return; }
+        Promise.all([api.getFinancialKPIs(uploadId), api.getComplianceKPIs(uploadId)])
             .then(([f, c]) => { setFin(f.financial_kpis); setComp(c.compliance_kpis); })
             .catch(e => setError(e.response?.data?.detail || e.message))
             .finally(() => setLoading(false));
@@ -90,7 +91,7 @@ export default function KPIPage() {
                     <div className="page-breadcrumb">Analytics › KPI Reports</div>
                     <h1>KPI Reports</h1>
                 </div>
-                <button className="btn btn-primary" onClick={() => exportSummaryCSV(uploadId)} style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                <button className="btn btn-primary" onClick={() => api.exportSummaryCSV(uploadId)} style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                     <Download size={16} /> Export Summary CSV
                 </button>
             </div>

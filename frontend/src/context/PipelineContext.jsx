@@ -4,13 +4,16 @@ const PipelineContext = createContext(null);
 
 const STORAGE_KEY = 'gst_pipeline_session';
 
+// 'local' (default, real app) or 'session' (demo: survives refresh, not new visits)
+const getStore = (type) => (type === 'session' ? sessionStorage : localStorage);
+
 /**
  * Read the persisted pipeline session from localStorage.
  * Returns an object with uploadId, classificationResult, anomalyResult, pipelineStage.
  */
-function loadSession() {
+function loadSession(key = STORAGE_KEY, storageType = 'local') {
     try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = getStore(storageType).getItem(key);
         if (raw) return JSON.parse(raw);
     } catch {
         /* corrupted – ignore */
@@ -21,9 +24,9 @@ function loadSession() {
 /**
  * Write the current pipeline state to localStorage.
  */
-function saveSession(state) {
+function saveSession(state, key = STORAGE_KEY, storageType = 'local') {
     try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        getStore(storageType).setItem(key, JSON.stringify(state));
     } catch {
         /* storage full – best effort */
     }
@@ -33,16 +36,20 @@ function saveSession(state) {
  * Remove the pipeline session from localStorage.
  * Called on signout or new CSV upload.
  */
-export function clearPipelineSession() {
+export function clearPipelineSession(key = STORAGE_KEY, storageType = 'local') {
     try {
-        localStorage.removeItem(STORAGE_KEY);
+        getStore(storageType).removeItem(key);
     } catch {
         /* storage unavailable – nothing to clear */
     }
 }
 
-export const PipelineProvider = ({ children }) => {
-    const saved = loadSession();
+/**
+ * `storageKey` / `storageType` let the demo keep its pipeline state under a
+ * separate key in sessionStorage so it never touches the real session.
+ */
+export const PipelineProvider = ({ children, storageKey = STORAGE_KEY, storageType = 'local' }) => {
+    const saved = loadSession(storageKey, storageType);
 
     const [uploadId, setUploadIdRaw] = useState(saved?.uploadId ?? null);
     const [classificationResult, setClassificationResultRaw] = useState(saved?.classificationResult ?? null);
@@ -54,9 +61,9 @@ export const PipelineProvider = ({ children }) => {
     const persist = useCallback((patch) => {
         // We read the current values from localStorage to merge correctly,
         // but for simplicity we keep an up-to-date ref via the patch pattern.
-        const current = loadSession() || {};
-        saveSession({ ...current, ...patch });
-    }, []);
+        const current = loadSession(storageKey, storageType) || {};
+        saveSession({ ...current, ...patch }, storageKey, storageType);
+    }, [storageKey, storageType]);
 
     const setUploadId = useCallback((v) => {
         setUploadIdRaw(v);
@@ -83,8 +90,8 @@ export const PipelineProvider = ({ children }) => {
         setClassificationResultRaw(null);
         setAnomalyResultRaw(null);
         setPipelineStageRaw('idle');
-        clearPipelineSession();
-    }, []);
+        clearPipelineSession(storageKey, storageType);
+    }, [storageKey, storageType]);
 
     return (
         <PipelineContext.Provider value={{

@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
-import { getFinancialNews } from '../api/analytics';
 import { Globe, ArrowUpRight, Clock, Loader2, AlertTriangle, TrendingUp, Zap, Newspaper } from 'lucide-react';
 import { Chip, Box, Tooltip, Fade, Grow, ToggleButtonGroup, ToggleButton } from '@mui/material';
+import { useDataSource } from '../data/DataSourceContext';
 
 export default function NewsPage() {
+    const { api } = useDataSource();
     const [news, setNews] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
@@ -18,7 +19,7 @@ export default function NewsPage() {
     useEffect(() => {
         const fetchNews = async () => {
             try {
-                const res = await getFinancialNews();
+                const res = await api.getFinancialNews();
                 setNews(res.articles || []);
             } catch (err) {
                 setError(err.response?.data?.detail || err.message || "Failed to load news");
